@@ -1,173 +1,111 @@
 {
-  "Nav": {
-    "about": "Sobre",
-    "experience": "Experiencia",
-    "projects": "Proyectos"
-  },
-  "Hero": {
-    "badge": "INGENIERO DE SOFTWARE & ARQUITECTO DE CALIDAD",
-    "headline": "Orquestando Ingeniería de Software, Calidad Full-Stack y GenAI",
-    "bio": "Como Ingeniero de Software y Arquitecto de Calidad, conecto el desarrollo backend, frontend y móvil con la calidad de software en todo el ciclo de vida. Diseño y estructuro soluciones de alto rendimiento, desarrollo aplicaciones robustas, creo frameworks de automatización y construyo agentes de GenAI para optimizar el ciclo de desarrollo.",
-    "metrics": {
-      "coverageValue": "95%+",
-      "coverageLabel": "Escala de Cobertura de Código",
-      "defectsValue": "7s",
-      "defectsLabel": "Orquestación Asíncrona (de 5m)",
-      "experienceValue": "10+",
-      "experienceLabel": "Años en Arquitectura de Calidad"
+  "Site": {
+    "title": "Vinicius Prado | Ingeniería de Automatización e Integración con IA",
+    "headline": "Ingeniería de automatización e integración con IA",
+    "description": "Conecto sistemas, automatizo procesos manuales y facilito las pruebas y la operación de integraciones por API.",
+    "skip": "Saltar al contenido",
+    "navigation": "Navegación principal",
+    "languages": "Idiomas",
+    "services": "Servicios",
+    "projects": "Portafolio",
+    "experience": "Experiencia profesional",
+    "contact": "Contacto",
+    "viewProjects": "Ver proyectos",
+    "viewServices": "Explorar servicios",
+    "delivery": "Cómo trabajo",
+    "portfolioIntro": "Explora un kit reproducible de validación de API y un caso de estudio sobre memoria persistente en un tutor con IA.",
+    "caseStudies": "Casos de estudio",
+    "viewCase": "Leer caso de estudio",
+    "about": "Sobre mí",
+    "bio": "Soy Vinicius Prado, ingeniero de software brasileño con experiencia en desarrollo backend, automatización de pruebas y observabilidad para sistemas financieros empresariales. Prado Engineering es el nombre que uso para mi portafolio independiente.",
+    "expertise": "Competencias técnicas",
+    "education": "Formación académica",
+    "degree": "Licenciatura en Sistemas de Información",
+    "contactBody": "Para proyectos iniciados en Upwork, usa los mensajes de la plataforma para hablar del alcance y los próximos pasos antes de iniciar el contrato.",
+    "back": "Volver al portafolio",
+    "unavailable": "Este caso de estudio está en revisión editorial",
+    "problem": "Problema de negocio",
+    "solution": "Solución",
+    "evidence": "Evidencia",
+    "limits": "Alcance y limitaciones",
+    "architecture": "Arquitectura",
+    "showDiagram": "Mostrar diagrama de arquitectura",
+    "run": "Ejecutar la demostración",
+    "source": "Ver el kit versionado",
+    "workflow": {
+      "connect": {
+        "title": "Conecto sistemas",
+        "body": "Alineo contratos de API y mapeos de datos."
+      },
+      "automate": {
+        "title": "Automatizo flujos",
+        "body": "Gestiono reintentos y derivo excepciones para revisión."
+      },
+      "validate": {
+        "title": "Verifico resultados",
+        "body": "Pruebo los flujos críticos y documento los resultados."
+      }
     },
-    "buttons": {
-      "projects": "Inspeccionar Casos Reales",
-      "linkedin": "Conectar en LinkedIn"
-    }
-  },
-  "Experience": {
-    "title": "Experiencia Profesional",
+    "offers": {
+      "integration": {
+        "title": "Integración de API y procesos",
+        "body": "Mueve datos entre herramientas y servicios sin traspasos manuales. Gestiona eventos duplicados y fallos temporales sin comprometer el flujo.",
+        "output": "Conectores, mapeos y pruebas de integración."
+      },
+      "ai": {
+        "title": "Automatización de procesos con IA",
+        "body": "Extrae o clasifica información, valida resultados estructurados y deriva casos inciertos a revisión humana.",
+        "output": "Resultados estructurados, etapas de revisión y registro de auditoría."
+      },
+      "reliability": {
+        "title": "Fiabilidad y pruebas de API",
+        "body": "Detecta dependencias lentas o con fallos y verifica qué ocurre cuando falla una integración crítica.",
+        "output": "Pruebas reproducibles, diagnósticos y guías operativas."
+      }
+    },
+    "skills": {
+      "backend": "Backend e integración · Python, Java, AWS, API REST",
+      "automation": "IA aplicada · resultados estructurados, memoria persistente, MCP",
+      "quality": "Fiabilidad · pruebas automatizadas, rendimiento, observabilidad"
+    },
     "roles": {
-      "role1": {
-        "period": "2020 - Presente",
-        "title": "Ingeniero de Software & Arquitecto de Calidad • Itaú Unibanco",
-        "description": "Mi trayectoria en el banco más grande de América Latina evolucionó desde el desarrollo de software y control de calidad hasta consolidarme como Ingeniero de Software & Arquitecto de Calidad, uniendo la construcción de código y calidad:\n\n• 2026 | Hub de Soluciones, Portal CRQ y SRE: Evolucioné el backend a un Hub de Soluciones y creé el Portal CRQ en GitHub Pages (chatbots integrados a StackSpot, dashboards de QuickSight y panel administrativo con proxy seguro). Diseñé el \"First Responder\" en Datadog Workflows y APIs de ServiceNow, automatizando la clasificación de incidentes en segundos.\n\n• 2025 | Plataformas Cloud e IA: Creé una plataforma Full-Stack en la nube (Java 21 Virtual Threads, Spring Boot, Angular, ECS Fargate) para paralelizar llamadas en más de 30 APIs de crédito, reduciendo la latencia de 5 minutos a 7 segundos. Lideré descubrimientos de Devin.AI y Copilot Agent Mode, elevando la cobertura al 90%.\n\n• 2023-2024 | Observabilidad y Shift-Left: Diseñé soluciones de SRE y telemetría en el equipo de CRQ. Lideré maratones de pruebas en la comunidad de Crédito, elevando la cobertura del 25% al 70%. Desarrollé virtualizaciones de servicios inteligentes (WireMock/Docker) que se autorrecuperan ante inestabilidades de red.\n\n• 2020-2022 | Ingeniería y Modernización: Desarrollé y optimicé software en los equipos de Custodia y Renegociación. Participé activamente en la modernización en Java de la calculadora de IOF, traduciendo reglas complejas de Mainframe a código Java usando BigDecimal para garantizar máxima precisión matemática.",
-        "skills": "Platform Engineering • GenAI • Java 21 • AWS • DataDog • Python • React • Quality Engineering • Software Engineering"
+      "Itau": {
+        "name": "Itaú Unibanco · Ingeniería de software",
+        "body": "Desarrollo backend, fiabilidad de API, automatización y observabilidad para sistemas financieros."
       },
-      "role2": {
-        "period": "2017 - 2020",
-        "title": "Analista de Automatización de Pruebas • Wipro (Asignado Full en Banco Bradesco)",
-        "description": "Desarrollé y escalé frameworks de automatización de pruebas de extremo a extremo (E2E) para importantes aplicaciones de banca digital (Next Bank) y plataformas de inversión (Ágora Inversiones), enfocándome en arquitectura móvil y confiabilidad de APIs:\n\n• Infraestructura de Automatización Móvil: Diseñé suites de pruebas móviles E2E robustas full stack, integrando grillas de ejecución a través de Mobile Center para reducir ciclos de regresión.\n\n• Frameworks Multicapa: Diseñé y mantuve frameworks de pruebas web escalables con Selenium y LeanFT, integrados con capas de validación de APIs automatizadas mediante Rest-Assured.\n\n• Colaboración Técnica: Actué como puente de calidad técnica entre squads de desarrollo y unidades de negocio, acelerando ciclos de lanzamiento y manteniendo una tasa extremadamente baja de defectos en producción.",
-        "skills": "Quality Engineering • Automation • Mobile • AWS • Development"
+      "Wipro": {
+        "name": "Wipro · Automatización de pruebas",
+        "body": "Validación automatizada de flujos móviles, web y de API en sistemas financieros."
       },
-      "role3": {
-        "period": "2015 - 2017",
-        "title": "Analista de Automatización de Pruebas y Pasante • RSI / Keeggo",
-        "description": "Comencé como pasante de tecnología y fui promovido a Analista de Automatización debido al conocimiento técnico aplicado en proyectos de grandes clientes (Santander, Rabobank, Itaú, BV, Banco Original y Cielo):\n\n• 2017 | Analista de Automatización: Desarrollé y optimicé flujos de ingesta de datos automatizados usando Talend ETL para asegurar consistencia de datos de prueba. Colaboré en la creación de scripts de regresión de UI web y desktop bajo estrictas normas de seguridad bancaria.\n\n• 2015-2016 | Pasante de Tecnología: Administré herramientas internas optimizando flujos de trabajo.",
-        "skills": "Test Engineering • Financial Systems • Agile"
+      "RSI": {
+        "name": "RSI · Ingeniería de calidad",
+        "body": "Automatización de pruebas y preparación de datos para software empresarial."
       }
     }
   },
-  "Education": {
-    "title": "Educación Académica",
-    "items": {
-      "postgrad": {
-        "period": "2026 - 2027",
-        "title": "Posgrado en IA Generativa",
-        "institution": "Universidade Federal de Goiás (UFG)",
-        "description": "Plan de estudios especializado centrado en LLMs, IA Agéntica y Arquitectura de Aprendizaje Automático."
-      },
-      "bachelor": {
-        "period": "Completado",
-        "title": "Licenciatura en Sistemas de Información",
-        "institution": "Título Universitario",
-        "description": "Fundamentos básicos en informática, ingeniería de software y arquitectura de sistemas."
-      }
-    }
-  },
-  "Certifications": {
-    "title": "Credenciales y Certificaciones",
-    "button": "Verificar Credenciales en Credly",
-    "link": "https://www.credly.com/users/vinicius-do-prado.1b53b92c/badges",
-    "groups": {
-      "genai": {
-        "title": "IA Generativa y Vanguardia",
-        "items": ["Anthropic MCP (Advanced Topics)", "UFG Especialista GenAI", "IBM GenAI para Líderes"]
-      },
-      "aws": {
-        "title": "Infraestructura en la Nube de AWS",
-        "items": ["AWS EKS (Kubernetes)", "AWS Fargate Containers", "AWS Observabilidad Core"]
-      },
-      "datadog": {
-        "title": "SRE y Observabilidad Principal",
-        "items": ["Datadog Log Management", "Datadog Workflows (SRE)", "Datadog SRE Core"]
-      }
-    }
-  },
-  "Projects": {
-    "title": "Proyectos Destacados",
-    "filters": {
-      "all": "Todos",
-      "private": "Arquitecturas Empresariales (Privado)",
-      "public": "Frameworks de Código Abierto (Público)"
-    },
-    "enterpriseBadge": "Caso de Estudio Empresarial | Desarrollado en Itaú Unibanco",
-    "items": {
-      "project1": {
-        "title": "Portal CRQ - Simplifica AI",
-        "description": "Hub de Autonomía de Ingeniería que unifica la Generación de Datos (Hexagonal/Java 21), SRE Runbooks, Chatbots de IA y Diagnóstico Automático de Cumplimiento Arquitectónico mediante la API de GitHub.",
-        "tags": "Java 21 • React • Hexagonal Architecture • AWS ECS Fargate • GitHub API • S3",
-        "type": "private"
-      },
-      "project2": {
-        "title": "First Responder SRE",
-        "description": "Orquestación automatizada para la clasificación de incidentes críticos en producción. Conecta Datadog Workflows, ServiceNow y Slack para reducir la latencia de guardia de horas a minutos.",
-        "tags": "Datadog Workflows • ServiceNow • Slack API • SRE y Observabilidad",
-        "type": "private"
-      },
-      "project3": {
-        "title": "iTomation Modernization",
-        "description": "Modernización y migración a la nube de la plataforma local de generación de datos de prueba. Utiliza hilos virtuales en Java 21 para orquestar 22 escenarios de negocio complejos.",
-        "tags": "Java 21 • Virtual Threads • Spring Boot • Angular 18 • ECS Fargate",
-        "type": "private"
-      },
-      "project4": {
-        "title": "Reactive Banking Test Harness",
-        "description": "Framework de código abierto de productividad en CI que simula escenarios bancarios de alta concurrencia con virtualizaciones inteligentes (WireMock/Testcontainers), contratos Pact JVM y caos.",
-        "tags": "Java 21 • Testcontainers • WireMock • Pact JVM • Chaos Engineering",
-        "type": "public"
-      }
-    }
-  },
-  "AboutPage": {
-    "title": "Sobre Mí",
-    "pillars": {
-      "blueprint": {
-        "title": "Los Cimientos y la Familia",
-        "content": "Mi curiosidad técnica comenzó mucho antes de iniciar mi carrera en Sistemas de Información. Siempre quise crear soluciones, generar calidad y optimizar sistemas para que fueran infalibles. Mi mayor pilar es mi familia. Estoy felizmente casado, comparto mi hogar con mi esposa y nuestras mascotas, y me preparo para la llegada de Hannah, el regalo que Jesús nos dio. Mi familia me forjó y me impulsa cada día a ser mi mejor versión, me hizo crecer, tener mayor responsabilidad y compromiso. Dedico todo de mí a cada proyecto que inicio y siempre me comprometo a aprender lo que sea necesario para alcanzar la maestría en cada entrega."
-      },
-      "scale": {
-        "title": "Escala y Ecosistema de Core Banking",
-        "content": "Pasé la última década desarrollando y escalando frameworks de automatización y desarrollo de sistemas en ecosistemas altamente complejos como los de las instituciones bancarias Itaú, Bradesco, Santander, Banco Original, Rabobank, Cielo y Banco BV. Participé de extremo a extremo en la transición, creación y evolución de sistemas hacia arquitecturas modernas, garantizando entregas completas y de alto impacto que atienden a millones de clientes diariamente."
-      },
-      "frontier": {
-        "title": "SRE, Portal de Soluciones y Frontera de IA",
-        "content": "En la comunidad de Crédito de Itaú Unibanco, diseñé el Portal CRQ (una arquitectura estática en GitHub Pages con chatbot de IA, dashboards, runbooks y diagnósticos) centralizando las soluciones para dar soporte a toda nuestra comunidad. También desarrollé el Hub de Soluciones (con Java 21, Virtual Threads, Spring Boot y ECS Fargate) reduciendo la ejecución de generación de datos de prueba de 5 minutos a 7 segundos. Además, lideré descubrimientos con Devin.AI y Copilot Agent Mode (elevando la cobertura de pruebas al 90% de los repositorios de la comunidad) y diseñé el flujo automatizado 'First Responder' en Datadog Workflows integrado con ServiceNow para la clasificación de incidentes en pocos minutos."
-      }
-    },
-    "manifesto": {
-      "title": "La Visión: Ingeniería de Software en la Era de la IA",
-      "content": "Con el auge de la Ingeniería Artificial Generativa, la velocidad de generación de código ha aumentado exponencialmente. Sin embargo, la falta de consistencia, pruebas y robustez se ha convertido en el mayor cuello de botella para las organizaciones modernas. El código escrito a alta velocidad sin las debidas salvaguardas de calidad genera una deuda técnica catastrófica.\n\nMi visión es liderar el movimiento de <bold>AI-Driven Quality</bold> y <bold>Spec-Driven Development (SDD)</bold>. Creo que la Ingeniería de Software moderna exige un enfoque holístico: conectar arquitecturas basadas en eventos (Event-Driven) y plataformas de desarrollo a entornos de simulación aislados (Test Harness). Mi experiencia multidisciplinar integrando Ingeniería de Software, SRE y Arquitectura de Calidad es el diferencial clave para anticipar riesgos de producción, garantizar seguridad de datos y respaldar decisiones técnicas fundamentadas en datos reales de observabilidad."
-    }
-  },
-  "ProjectDetails": {
-    "data-platform": {
-      "title": "Modernización de iTomation: Plataforma Corporativa de Geração de Dados Massivos | Construido en Itaú Unibanco",
-      "stack": "Java 21, Virtual Threads, Paralelismo PES, Spring Boot 3.x, Angular 18, JUnit, Jest, Pitest, StrykerJS, Testcontainers, WireMock, LocalStack, Terraform, AWS ECS Fargate, AWS API Gateway, S3, CloudFront, GitHub Actions",
-      "businessProblem": "La plataforma anterior (iTomation) era una herramienta monolítica de Python de ejecución puramente local en las máquinas de los desarrollores. Obligaba a los equipos a clonar y compilar código manualmente en sus máquinas, sufría de duplicaciones infinitas de llamadas a APIs debido a la falta de arquitectura y poseía una UI rústica en Python que solo perfiles técnicos sabían operar, obstaculizando las homologaciones.",
-      "technicalSolution": "Reconstrucción total del sistema con arquitectura DDD (división core/ y producto/), unificando microsservicios reutilizables. Desarrollé el backend en Java 21 con Spring Boot 3.x y orquesté 22 flujos complejos (orquestaciones de 12 a 32 llamadas concurrentes a APIs bancarias). La latencia cayó de 5 minutos a 7 segundos al paralelizar las llamadas mediante Virtual Threads y Parallel Execution Services (PES) tras recuperar el ID_Cliente en la primera llamada síncrona. La UI se desarrolló en Angular 18 alojada en S3 + CloudFront.",
-      "impactMetrics": "Latencia de generación reducida de 5 minutos a 7 segundos. Cobertura de pruebas unitarias al 95% (JUnit) en backend y 92% (Jest) en frontend. Pruebas de mutación al 90% (Pitest) y 70% (StrykerJS). Infraestructura automatizada con Terraform en AWS ECS Fargate y CI/CD mediante GitHub Actions.",
-      "mermaidChart": "graph TD\n  subgraph Frontend [Capana de Presentacion - Estatica]\n    UI[Portal Web - Angular 18]\n    CF[AWS CloudFront - CDN]\n    S3[AWS S3 - Hosting]\n    UI <--> CF\n    CF <--> S3\n  end\n  subgraph Gateway [Enrutamiento & Seguridad - AWS]\n    GW[AWS API Gateway - Custom Domain]\n    VPC[VPC Link & NLB]\n    CF -->|HTTPS / REST API| GW\n    GW -->|Tunnel Privado| VPC\n  end\n  subgraph Backend [Plataforma Java 21 - Core Engine]\n    Fargate[ECS Fargate Task - Spring Boot 3]\n    Sec[AWS Secrets Manager]\n    PES[Parallel Execution Service]\n    VT[Virtual Threads Executor]\n    VPC --> Fargate\n    Fargate -.->|Claves| Sec\n    Fargate -->|Orquestacion| PES\n    PES -->|Thread Forking| VT\n  end\n  subgraph Downstream [Canales Downstream & Consumo]\n    SyncAPI[API Cadastral - Llamada Sincrona]\n    Broker(PES / Hilos Virtuales)\n    APIs[12 a 32 APIs Bancarias]\n    Data[Massa de Datos Consolidada]\n    VT -->|1. Busca ID_Cliente| SyncAPI\n    SyncAPI -->|Retorna ID_Cliente| Broker\n    Broker -->|2. Paralelizacion Concurrente| APIs\n    APIs -->|Consolidacion de Masas| Data\n  end"
-    },
-    "crq-portal": {
-      "title": "Portal CRQ - Simplifica AI: Hub de Autonomía de Ingeniería | Construido en Itaú Unibanco",
-      "stack": "Java 21, Virtual Threads, Spring Boot 3.x, React, Tailwind CSS, Docusaurus, JUnit, Pitest, Testcontainers, LocalStack, Terraform, AWS ECS Fargate, AWS API Gateway, S3, GitHub Actions",
-      "businessProblem": "La comunidad de Crédito sufría por la dispersión de herramientas operativas, procesos manuales de documentación y barreras para consultar la salud técnica o registros de incidentes. Integrar estos puntos débiles requería un portal unificado que centralizara la generación de datos, runbooks, auditorías de cumplimiento y guías en un formato self-service.",
-      "technicalSolution": "Desarrollo de un Hub de Soluciones bajo Arquitectura Hexagonal en el backend (Java 21, Spring Boot y Hilos Virtuales en ECS Fargate) conectado a un portal React estático alojado en GitHub Pages que se comunica mediante proxies seguros en AWS API Gateway. El backend encapsula: 'massa' (generador paralelizado), 'runbook' (persistencia en S3 de JSON de incidentes mediante POST/GET/DELETE), 'agentchatbot' (integraciones de LLM con persona y contexto de base de conocimiento), y 'arquitetura' (servicio complejo que consume la API de GitHub REST, evalúa repositorios activos en los últimos 6 meses contra las directrices de Arquitectura de Referencia, evaluando Codeowners, SDD y BMAD, y escribe los scorecards en S3). La pestaña Lighthouse en el front incrusta tableros de Amazon QuickSight junto con una bitácora interactiva de incidentes de 9 bloques.",
-      "impactMetrics": "Arquitectura unificada y modularizada. Lanzamiento de un CLI propio para la distribución de la arquitectura de referencia. Diagnóstico automatizado cubriendo el 100% de los repositorios activos. Cobertura de pruebas del 95% (JUnit) y 90% (Pitest) en todo el backend.",
-      "mermaidChart": "graph TD\n  subgraph UI [Frontend - React / Docusaurus]\n    Page[GitHub Pages]\n    MassaUI[Generacion de Datos]\n    LightUI[Lighthouse - Incidentes SRE]\n    ArchUI[Diagnostico de Arquitectura]\n    ChatUI[Agente Chatbot AI]\n  end\n  subgraph Gateway [API Gateway / Proxy]\n    GW[AWS API Gateway]\n  end\n  subgraph Core [Backend Hub - Arquitectura Hexagonal]\n    Hub[Java 21 / ECS Fargate]\n    Run[Domain: Runbook SRE]\n    Massa[Domain: Massa de Dados]\n    Arch[Domain: Validador de Arquitectura]\n    Agent[Domain: LLM Wrapper]\n  end\n  subgraph Storage [Infraestructura & APIs Externas]\n    S3[AWS S3 Buckets]\n    GH[GitHub Rest API]\n    LLM[Proveedor LLM - Contextual Persona]\n  end\n  Page --> MassaUI & LightUI & ArchUI & ChatUI\n  MassaUI & LightUI & ArchUI & ChatUI -->|REST Proxy Calls| GW\n  GW --> Hub\n  Hub --> Run & Massa & Arch & Agent\n  Run -->|Salvar/Leer JSON| S3\n  Arch -->|POST Trigger / GET JSON| S3\n  Arch -->|Escanear Repositorios| GH\n  Agent -->|Query via KS| LLM"
-    },
-    "first-responder": {
-      "title": "First Responder SRE: Automatización de Incidentes Críticos | Construido en Itaú Unibanco",
-      "stack": "Datadog Workflows, APIs de ServiceNow, AWS S3, dashboards de QuickSight, Slack APIs, GitHub Actions",
-      "businessProblem": "Operaciones dispersas de SRE y falta de estandarización en la clasificación de incidentes de producción críticos en la comunidad de Crédito, generando latencia de horas para el diagnóstico y respuesta de guardia.",
-      "technicalSolution": "Arquitectura del flujo 'First Responder' con Datadog Workflows integrado con la API de ServiceNow, escaneando fallos de log, ejecutando runbooks de diagnóstico automatizados y activando alertas en Slack con contexto de depuración en minutos.",
-      "impactMetrics": "Redujo la latência media de diagnóstico y enrutamiento de incidentes en producción de horas a menos de 5 minutos, automatizando runbooks y aumentando la eficiencia operativa de SRE en un 40%.",
-      "mermaidChart": "graph TD\n  subgraph EventSource [Origen de Eventos]\n    Prod[Incidente Critico - Produccion]\n    DD(Datadog Monitors / Alertas APM)\n    Prod -->|Logs & Anomalias| DD\n  end\n  subgraph Automation [Orquestacion de Automacao]\n    DDWF(Datadog Workflows)\n    Bot(Chatbot IA - StackSpot API)\n    DD -->|Webhook Trigger| DDWF\n    DDWF <-->|Diagnostico Inteligente| Bot\n  end\n  subgraph SRE_Portal [Portal Admin CRQ & Mappings]\n    S3[AWS S3 - Mappings]\n    Page[GitHub Pages - CRQ Portal UI]\n    DDWF -->|Proxy Auth & Fetch Rules| S3\n    Page <-->|Consulta QuickSight Dashboards| S3\n  end\n  subgraph Incident_Management [Gestion de Incidentes & Alertas]\n    SNOW[ServiceNow API - Registro]\n    Slack[Alertas Slack On-Call Squads]\n    DDWF -->|1. Registro y Clasificacion Automatica| SNOW\n    DDWF -->|2. Notificacion y Enlace al Runbook| Slack\n  end"
-    },
+  "Cases": {
     "reactive-banking-harness": {
-      "title": "Harnés de Pruebas de Banca Reactiva y Motor de Caos | Código Abierto",
-      "repoLink": "https://github.com/prado-x/reactive-banking-harness",
-      "stack": "Spring Boot 3.x, Java 21, Testcontainers, Contenedores Docker de WireMock, Pact Framework (Contratos del Consumidor), GitHub Actions",
-      "description": "Framework de productividad de código abierto enfocado en simular escenarios bancarios altamente resilientes y concurrentes dentro del pipeline de CI.",
-      "technicalSolution": "Aislamiento completo del entorno de pruebas utilizando instancias de WireMock dentro de contenedores de Testcontainers en GitHub Actions, eliminando fluctuaciones de red. Implementación de pruebas de contrato usando Pact Framework (Pact-JVM) para proteger la compatibilidad de las firmas de API aguas abajo. Injección de Chaos Engineering (latencia artificial y caídas de paquetes de red mediante WireMock) para validar si los hilos virtuales centrales del sistema se autorrecuperan bajo estrés extremo de infraestructura.",
-      "mermaidChart": "graph TD\n  subgraph Pipelines [Pipeline de Integracion Continua - CI]\n    GHA[GitHub Actions CI Runner]\n  end\n  subgraph TestEnvironment [Sandbox Aislado - Testcontainers]\n    TC(Testcontainers Core Controller)\n    Mock(WireMock Docker - Mocks)\n    Pact(Pact JVM Consumer - Pruebas de Contrato)\n    GHA -->|Provisionamiento Automatico| TC\n    TC -->|Container Spawning| Mock\n    TC -->|Execution Hook| Pact\n  end\n  subgraph ResiliencyEngine [Validacion de Resiliencia - Core App]\n    App(Sistema Central - Java 21 Hilos Virtuales)\n    Chaos(WireMock Chaos Injector - Latencia/Caidas)\n    Pact -->|Validacion de Firmas| App\n    Mock -->|Virtualizacion de Servicios| App\n    Chaos -.->|Injeccion de Latencia & Fallos| App\n    App -->|Autorrecuperacion & Circuit Breaking| Status(Estado Final Resiliente)\n  end"
+      "title": "AIOneVT Reusable Validation Kit 1.0",
+      "status": "Kit público · demostración sintética",
+      "summary": "Valida flujos de API de varios pasos con servicios financieros ficticios y genera evidencia reproducible.",
+      "problem": "Cuando los datos de preparación y las dependencias forman parte de un flujo, puede ser difícil distinguir un fallo de preparación de un defecto en la aplicación probada.",
+      "solution": "Un ejecutor en Node.js lee un escenario, comprueba prerrequisitos, llama a simuladores HTTP locales y genera aserciones, trazas e informes HTML.",
+      "evidence": "La reproducción local verificó 85 entradas del manifiesto, 11 pruebas automatizadas y los ocho resultados sintéticos esperados. Entre los resultados negativos esperados hay una asociación incorrecta y una dependencia bloqueada.",
+      "limits": "El kit usa dos contratos ficticios y simuladores locales. El simulador define el comportamiento de la repetición. Los resultados se aplican a los escenarios sintéticos.",
+      "flow": "El escenario define los resultados esperados. El ejecutor aplica el plan con simuladores locales, comprueba aserciones y registra evidencia.",
+      "diagram": "flowchart TD\n A[\"Escenario\"] --> B[\"Plan de validación\"] --> C[\"Ejecutor Node.js\"]\n C --> D[\"Simuladores HTTP locales\"]\n C --> E[\"Aserciones e informes\"]",
+      "setup": "Clona el repositorio público y usa Node.js 24 o 26. La demostración funciona localmente sin instalar dependencias."
+    },
+    "english-brain": {
+      "title": "English Together · Tutor con IA y memoria persistente",
+      "status": "Implementación privada · caso de estudio público",
+      "summary": "Conserva el contexto de aprendizaje entre sesiones y registra el progreso con evidencia estructurada de la práctica.",
+      "problem": "Una conversación con un tutor puede ofrecer comentarios, pero el seguimiento del progreso requiere continuidad entre sesiones y una forma de distinguir respuestas independientes de la práctica asistida.",
+      "solution": "La implementación usa Next.js, Supabase/Postgres, Gemini y LangGraph. Un proceso en segundo plano procesa evidencia de práctica para el modelo de progreso. El proyecto privado también define una integración MCP para herramientas autorizadas.",
+      "evidence": "Ejemplo ilustrativo: un estudiante escribe una actualización ficticia sobre una API. El tutor sugiere una frase más clara y el registro de práctica distingue la respuesta original de la reescritura asistida.",
+      "limits": "Este caso describe la arquitectura con un ejemplo ficticio. El código y los registros de aprendizaje son privados. La preparación para producción y una demostración en vivo requieren validación.",
+      "flow": "Una actividad enviada entra en el flujo del tutor. El proceso en segundo plano procesa la evidencia y la aplicación lee el estado de progreso persistido.",
+      "diagram": "flowchart TD\n A[\"Actividad enviada\"] --> B[\"Flujo del tutor\"] --> C[\"Procesador de evidencia\"] --> D[\"Progreso en Supabase\"]"
     }
   }
 }
