@@ -2,6 +2,8 @@ import Link from "next/link";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { locales } from "../../i18n/config";
+import LighthouseMedia from "../../components/LighthouseMedia";
+import NoiseOverlay from "../../components/NoiseOverlay";
 import LocaleSwitcher from "../../components/LocaleSwitcher";
 import { github, linkedin } from "../../lib/portfolio";
 import "../globals.css";
@@ -21,7 +23,9 @@ export default async function LocaleLayout({ children, params }: {
 
   return (
     <html lang={locale} className="dark">
-      <body className="bg-navy-950 text-navy-200 antialiased">
+      <body className="isolate bg-navy-950 text-navy-200 antialiased">
+        <LighthouseMedia />
+        <NoiseOverlay />
         <a className="skip-link" href="#main-content">{t("skip")}</a>
         <header className="site-header">
           <div className="site-shell header-inner">

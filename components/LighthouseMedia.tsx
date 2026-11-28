@@ -16,7 +16,7 @@ export default function LighthouseMedia() {
         muted
         playsInline
         preload="none"
-        className="absolute inset-0 w-full h-full object-cover opacity-75 mix-blend-luminosity bg-navy-950"
+        className="absolute inset-0 w-full h-full motion-reduce:hidden object-cover opacity-75 mix-blend-luminosity bg-navy-950"
         aria-hidden="true"
       >
         <source src={`${basePath}/videos/lighthouse-storm.mp4`} type="video/mp4" />

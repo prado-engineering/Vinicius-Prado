@@ -1,4 +1,5 @@
 import Link from "next/link";
+import AnimatedHero from "../../components/AnimatedHero";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { caseSlugs, github, linkedin, portfolioMetadata } from "../../lib/portfolio";
 
@@ -19,24 +20,16 @@ export default async function Home({ params }: Props) {
   return (
     <main id="main-content" tabIndex={-1}>
       <section className="hero site-shell" aria-labelledby="home-title">
-        <div>
-          <p className="eyebrow">Vinicius Prado</p>
-          <h1 id="home-title">{t("headline")}</h1>
-          <p className="hero-stack">Python · Java · AWS · APIs</p>
-          <p className="hero-intro">{t("description")}</p>
-          <div className="actions">
-            <a className="button primary" href="#projects">{t("viewProjects")}</a>
-            <a className="button" href="#services">{t("viewServices")}</a>
-          </div>
-        </div>
-        <aside className="workflow" aria-label={t("delivery")}>
-          <p className="eyebrow">{t("delivery")}</p>
-          <ol>
-            {["connect", "automate", "validate"].map((step) => (
-              <li key={step}><strong>{t(`workflow.${step}.title`)}</strong><span>{t(`workflow.${step}.body`)}</span></li>
-            ))}
-          </ol>
-        </aside>
+        <AnimatedHero translations={{
+          badge: "Vinicius Prado · Python · Java · AWS · APIs",
+          headline: t("headline"),
+          bio: t("description"),
+          buttons: { projects: t("viewProjects"), services: t("viewServices") },
+          highlights: ["connect", "automate", "validate"].map((step) => ({
+            title: t(`workflow.${step}.title`),
+            description: t(`workflow.${step}.body`),
+          })),
+        }} />
       </section>
 
       <section className="site-section site-shell" id="services">

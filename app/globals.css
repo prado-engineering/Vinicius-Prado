@@ -55,7 +55,7 @@ a, summary { -webkit-tap-highlight-color: transparent; }
 .skip-link { position: absolute; inset: 0.5rem auto auto 0.5rem; z-index: 5; transform: translateY(-200%); padding: 0.75rem; background: #7de5db; color: #0b171a; }
 .skip-link:focus { transform: none; }
 
-.hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(16rem, 0.53fr); align-items: center; gap: clamp(1.7rem, 6vw, 5rem); padding-block: clamp(4rem, 10vw, 8rem); }
+.hero { position: relative; padding-block: clamp(3rem, 6vw, 6rem); }
 h1, h2, h3, h4 { color: #f1f5f9; font-weight: 650; line-height: 1.14; }
 h1 { font-size: clamp(2.65rem, 6.4vw, 5.45rem); letter-spacing: -0.055em; text-wrap: balance; }
 h2 { font-size: clamp(1.8rem, 3vw, 2.65rem); letter-spacing: -0.035em; }
@@ -69,14 +69,10 @@ h3, h4 { font-size: 1.24rem; }
 .button { min-height: 2.8rem; display: inline-flex; align-items: center; gap: 0.55rem; border: 1px solid #465564; border-radius: 0.45rem; padding: 0.6rem 1rem; font-weight: 650; }
 .button.primary { background: #7de5db; color: #0b171a; border-color: #7de5db; }
 .button:hover { border-color: #a3f1e9; }
-.workflow { background: radial-gradient(ellipse at top left, #173036, #12171e 72%); border: 1px solid #33454b; border-radius: 0.8rem; padding: 1.5rem; }
-.workflow li { display: grid; gap: 0.25rem; padding: 0.9rem 0 0.9rem 0.95rem; border-inline-start: 1px solid #426767; }
-.workflow strong { color: #edf4f8; }
-.workflow li span { color: #b7c6d4; font-size: 0.9rem; }
 .site-section { border-top: 1px solid #252d36; padding-block: clamp(2.5rem, 6vw, 4.5rem); }
 .card-grid { display: grid; gap: 1rem; grid-template-columns: repeat(3, minmax(0, 1fr)); margin-block-start: 1.35rem; }
 .case-grid, .detail-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.portfolio-card { min-width: 0; padding: clamp(1.1rem, 2.5vw, 1.75rem); border-radius: 0.75rem; background: #12171e; border: 1px solid #2b3742; }
+.portfolio-card { min-width: 0; padding: clamp(1.1rem, 2.5vw, 1.75rem); border-radius: 0.75rem; background: rgb(18 21 27 / 68%); border: 1px solid rgb(148 163 184 / 25%); backdrop-filter: blur(16px) saturate(135%); }
 .portfolio-card p, .section-intro, .split-section p, .contact-panel p { margin-block-start: 0.65rem; }
 .portfolio-card .eyebrow, .portfolio-card .card-note { color: #7de5db; font-size: 0.85rem; }
 .portfolio-card .eyebrow { margin-block-start: 0; }
@@ -90,7 +86,7 @@ h3, h4 { font-size: 1.24rem; }
 .expertise-list { margin-block-start: 0.75rem; display: grid; gap: 0.75rem; }
 .expertise-list li, .experience-entry { border-inline-start: 1px solid #426767; padding-inline-start: 0.85rem; }
 .experience-entry { margin-block-start: 1.1rem; }
-.contact-panel { border: 1px solid #426767; background: #142127; border-radius: 0.8rem; padding: clamp(1.3rem, 4vw, 2.5rem); }
+.contact-panel { border: 1px solid #426767; background: rgb(20 33 39 / 72%); backdrop-filter: blur(16px) saturate(135%); border-radius: 0.8rem; padding: clamp(1.3rem, 4vw, 2.5rem); }
 .site-footer { border-block-start: 1px solid #252d36; border-block-end: 0; }
 .footer-inner { color: #b7c6d4; font-size: 0.875rem; }
 .detail-page { padding-block: 2rem 4rem; }
@@ -109,3 +105,6 @@ pre { overflow-x: auto; padding: 1rem; background: #0b0c10; margin-block: 1rem; 
   .hero, .card-grid, .split-section { grid-template-columns: minmax(0, 1fr); }
   .hero { padding-block: 3rem; }
 }
+
+.site-header, .site-footer { background: rgb(11 12 16 / 75%); backdrop-filter: blur(16px) saturate(135%); }
+.glass-panel { background: rgb(18 21 27 / 68%); border: 1px solid rgb(148 163 184 / 25%); backdrop-filter: blur(16px) saturate(135%); }
