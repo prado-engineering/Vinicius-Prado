@@ -1,43 +1,35 @@
 import { getTranslations, getLocale } from "next-intl/server";
+import { caseSlugs, kit, legacySlugs } from "../lib/portfolio";
 import ProjectsFilter from "./ProjectsFilter";
 
 export default async function FeaturedProjects() {
   const t = await getTranslations("Projects");
   const locale = await getLocale();
   
+  const cases = await getTranslations("Cases");
+  const site = await getTranslations("Site");
   const projectsData = [
-    { 
-      key: "project1", 
-      slug: "crq-portal",
-      title: t('items.project1.title'),
-      description: t('items.project1.description'),
-      tags: t('items.project1.tags'),
-      type: "private" as const
-    },
-    { 
-      key: "project2", 
-      slug: "first-responder",
-      title: t('items.project2.title'),
-      description: t('items.project2.description'),
-      tags: t('items.project2.tags'),
-      type: "private" as const
-    },
-    { 
-      key: "project3", 
-      slug: "data-platform",
-      title: t('items.project3.title'),
-      description: t('items.project3.description'),
-      tags: t('items.project3.tags'),
-      type: "private" as const
-    },
-    { 
-      key: "project4", 
-      slug: "reactive-banking-harness",
-      title: t('items.project4.title'),
-      description: t('items.project4.description'),
-      tags: t('items.project4.tags'),
-      type: "public" as const
-    }
+    ...caseSlugs.map((slug) => ({
+      key: slug,
+      slug,
+      title: cases(`${slug}.title`),
+      description: cases(`${slug}.summary`),
+      badge: cases(`${slug}.status`),
+      tags: slug === "reactive-banking-harness" ? "Node.js • HTTP APIs • JSON" : "Next.js • Supabase • Gemini • MCP",
+      type: slug === "reactive-banking-harness" ? "public" as const : "private" as const,
+      source: slug === "reactive-banking-harness" ? kit : undefined,
+    })),
+    ...[legacySlugs[1], legacySlugs[2], legacySlugs[0]].map((slug, index) => {
+      const key = `project${index + 1}`;
+      return {
+        key: slug, slug,
+        title: t(`items.${key}.title`),
+        description: t(`items.${key}.description`),
+        tags: t(`items.${key}.tags`),
+        type: "private" as const,
+        badge: site("unavailable"),
+      };
+    }),
   ];
 
   const filters = {
@@ -56,7 +48,7 @@ export default async function FeaturedProjects() {
         locale={locale} 
         projects={projectsData} 
         filters={filters} 
-        enterpriseBadge={t('enterpriseBadge')}
+        allTechnologies={t("techAll")} emptyMessage={t("empty")} sourceLabel={site("source")}
       />
     </section>
   );

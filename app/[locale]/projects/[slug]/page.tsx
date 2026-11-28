@@ -13,9 +13,10 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: Props) {
   const { slug, locale } = await params;
-  const t = await getTranslations({ locale, namespace: "Site" });
-  if (legacySlugs.some((entry) => entry === slug)) {
-    return { title: t("unavailable"), robots: { index: false, follow: true } };
+  const legacyIndex = legacySlugs.indexOf(slug as typeof legacySlugs[number]);
+  if (legacyIndex !== -1) {
+    const projects = await getTranslations({ locale, namespace: "Projects" });
+    return { title: projects(`items.project${[3, 1, 2][legacyIndex]}.title`), robots: { index: false, follow: true } };
   }
   if (!caseSlugs.some((entry) => entry === slug)) notFound();
   const project = await getTranslations({ locale, namespace: `Cases.${slug}` });
@@ -28,8 +29,21 @@ export default async function ProjectPage({ params }: Props) {
   const t = await getTranslations({ locale, namespace: "Site" });
   const back = <Link className="text-link" href={`/${locale}/#projects`}>{t("back")}</Link>;
 
-  if (legacySlugs.some((entry) => entry === slug)) {
-    return <main className="site-shell detail-page" id="main-content" tabIndex={-1}>{back}<h1>{t("unavailable")}</h1></main>;
+  const legacyIndex = legacySlugs.indexOf(slug as typeof legacySlugs[number]);
+  if (legacyIndex !== -1) {
+    const projects = await getTranslations({ locale, namespace: "Projects" });
+    const key = `items.project${[3, 1, 2][legacyIndex]}`;
+    return (
+      <main className="site-shell detail-page" id="main-content" tabIndex={-1}>
+        {back}
+        <header className="portfolio-card case-hero">
+          <h1>{projects(`${key}.title`)}</h1>
+          <p className="hero-intro">{projects(`${key}.description`)}</p>
+          <p>{projects(`${key}.tags`)}</p>
+          <p>{t("legacyScope")}</p>
+        </header>
+      </main>
+    );
   }
   if (!caseSlugs.some((entry) => entry === slug)) notFound();
 
@@ -39,7 +53,7 @@ export default async function ProjectPage({ params }: Props) {
   return (
     <main className="site-shell detail-page" id="main-content" tabIndex={-1}>
       {back}
-      <header>
+      <header className="portfolio-card case-hero">
         <p className="eyebrow">{project("status")}</p>
         <h1>{project("title")}</h1>
         <p className="hero-intro">{project("summary")}</p>

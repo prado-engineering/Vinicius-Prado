@@ -1,53 +1,65 @@
-import Link from "next/link";
+import { Inter, Space_Grotesk, JetBrains_Mono } from "next/font/google";
+import { NextIntlClientProvider } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { locales } from "../../i18n/config";
+import Header from "../../components/Header";
+import Footer from "../../components/Footer";
 import LighthouseMedia from "../../components/LighthouseMedia";
 import NoiseOverlay from "../../components/NoiseOverlay";
-import LocaleSwitcher from "../../components/LocaleSwitcher";
-import { github, linkedin } from "../../lib/portfolio";
 import "../globals.css";
+
+const interBody = Inter({
+  variable: "--font-body",
+  subsets: ["latin"],
+});
+
+const spaceGroteskDisplay = Space_Grotesk({
+  variable: "--font-display",
+  subsets: ["latin"],
+});
+
+const jetbrainsMono = JetBrains_Mono({
+  variable: "--font-mono",
+  subsets: ["latin"],
+});
 
 export function generateStaticParams() {
   return locales.map((locale) => ({ locale }));
 }
 
-export default async function LocaleLayout({ children, params }: {
+export default async function LocaleLayout({
+  children,
+  params
+}: Readonly<{
   children: React.ReactNode;
   params: Promise<{ locale: string }>;
-}) {
+}>) {
   const { locale } = await params;
-  if (!locales.includes(locale)) notFound();
+  if (!locales.includes(locale)) {
+    notFound();
+  }
+
   setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: "Site" });
 
   return (
-    <html lang={locale} className="dark">
-      <body className="isolate bg-navy-950 text-navy-200 antialiased">
-        <LighthouseMedia />
-        <NoiseOverlay />
+    <html
+      lang={locale}
+      className={`${interBody.variable} ${spaceGroteskDisplay.variable} ${jetbrainsMono.variable} h-full antialiased dark`}
+      suppressHydrationWarning
+    >
+      <body className="min-h-full flex flex-col bg-navy-950 text-foreground font-sans relative isolate">
         <a className="skip-link" href="#main-content">{t("skip")}</a>
-        <header className="site-header">
-          <div className="site-shell header-inner">
-            <Link className="brand" href={`/${locale}/`}>
-              <span className="brand-mark" aria-hidden="true">P</span>
-              Prado Engineering
-            </Link>
-            <nav className="main-nav" aria-label={t("navigation")}>
-              {["services", "projects", "experience", "contact"].map((item) => (
-                <Link key={item} href={`/${locale}/#${item}`}>{t(item)}</Link>
-              ))}
-            </nav>
-            <LocaleSwitcher currentLocale={locale} label={t("languages")} />
+        <LighthouseMedia playLabel={t("playBackground")} pauseLabel={t("pauseBackground")} />
+        <NoiseOverlay />
+        <NextIntlClientProvider messages={null}>
+          <Header locale={locale} />
+          <div className="flex-1 w-full">
+            {children}
           </div>
-        </header>
-        {children}
-        <footer className="site-footer">
-          <div className="site-shell footer-inner">
-            <span>© 2026 Vinicius Prado</span>
-            <div><a href={github}>GitHub</a><a href={linkedin}>LinkedIn</a></div>
-          </div>
-        </footer>
+          <Footer />
+        </NextIntlClientProvider>
       </body>
     </html>
   );

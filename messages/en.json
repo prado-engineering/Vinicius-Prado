@@ -81,7 +81,11 @@
         "name": "RSI · Quality engineering",
         "body": "Test automation and data preparation for enterprise software."
       }
-    }
+    },
+    "upworkCTA": "View Upwork profile",
+    "legacyScope": "This public summary omits internal architecture and metrics pending authorization.",
+    "playBackground": "Play background video",
+    "pauseBackground": "Pause background video"
   },
   "Cases": {
     "reactive-banking-harness": {
@@ -107,5 +111,129 @@
       "flow": "A practice submission enters the tutor workflow. The worker processes evidence and the application reads the persisted progress state.",
       "diagram": "flowchart TD\n A[\"Practice submission\"] --> B[\"Tutor workflow\"] --> C[\"Evidence worker\"] --> D[\"Supabase progress state\"]"
     }
+  },
+  "Nav": {
+    "about": "About",
+    "experience": "Experience",
+    "projects": "Projects"
+  },
+  "AboutPage": {
+    "title": "About Me",
+    "pillars": {
+      "blueprint": {
+        "title": "Foundations & Family",
+        "content": "My curiosity about technology began before my Information Systems degree. I enjoy building software, improving quality, and making systems easier to operate. My family is the foundation of how I work: with responsibility, curiosity, and commitment to what I deliver."
+      },
+      "scale": {
+        "title": "Scale & Core Banking Ecosystem",
+        "content": "I have built and expanded test automation and software systems in financial services, working across web, mobile, and backend. My experience includes modernizing legacy software and helping teams validate critical integrations."
+      },
+      "frontier": {
+        "title": "SRE, Solutions Portal & AI Frontier",
+        "content": "My work spans Java and AWS platforms, observability, incident triage automation, and applied AI for software engineering. I focus on giving teams reproducible checks and evidence they can use to diagnose problems and improve integrations."
+      }
+    },
+    "manifesto": {
+      "title": "The Vision: Software Engineering in the AI Era",
+      "content": "With the rise of Generative AI, code generation speed has increased exponentially. However, the lack of consistency, testing, and robustness has become the single largest bottleneck for modern engineering organizations. Code written at warp speed without proper quality guardrails yields catastrophic technical debt.\n\nMy vision is to lead the charge in <bold>AI-Driven Quality</bold> and <bold>Spec-Driven Development (SDD)</bold>. Modern Software Engineering demands a holistic approach: bridging complex Event-Driven architectures and developer platform frameworks with isolated simulation harnesses. My multi-disciplinary background combining Software Engineering, SRE, and Quality Architecture serves as the key differentiator to anticipate production risks, ensure data security, and sustain technical decisions backed by real observability data."
+    }
+  },
+  "Experience": {
+    "title": "Professional Experience",
+    "roles": {
+      "role1": {
+        "period": "2020 - Present",
+        "title": "Software Engineer & Quality Architect · Itaú Unibanco",
+        "description": "2026 | Platform Engineering & SRE. Built internal engineering tools and automated parts of incident triage and diagnostics.\n\n2025 | Cloud Platforms & Applied AI. Built test-data workflows using Java 21, Spring Boot, Angular and AWS. Evaluated AI-assisted development and test workflows.\n\n2023–2024 | Observability & Shift-Left. Developed telemetry and test automation practices. Used service virtualization to validate integration contracts in CI.\n\n2020–2022 | Engineering & Modernization. Contributed to modernization of legacy financial logic in Java, using decimal arithmetic for precision.",
+        "skills": "Platform Engineering • GenAI • Java 21 • AWS • DataDog • Python • React • Quality Engineering • Software Engineering"
+      },
+      "role2": {
+        "period": "2017 - 2020",
+        "title": "Test Automation Analyst · Wipro",
+        "description": "Built end-to-end automation for digital banking and investment workflows.\n\nMobile: developed regression suites and integrated device execution grids.\n\nWeb and API: built Selenium and LeanFT frameworks and REST validation with REST Assured.\n\nDelivery: worked with engineering and business teams to validate release scenarios.",
+        "skills": "Quality Engineering • Automation • Mobile • AWS • Development"
+      },
+      "role3": {
+        "period": "2015 - 2017",
+        "title": "Test Automation Analyst & Intern • RSI / Keeggo",
+        "description": "2017 | Test Automation Analyst. Developed Talend ETL workflows for test data and automated web and desktop scenarios for financial projects.\n\n2015–2016 | Technology Intern. Maintained internal tools and improved departmental workflows.",
+        "skills": "Test Engineering • Financial Systems • Agile"
+      }
+    }
+  },
+  "Education": {
+    "title": "Academic Background",
+    "items": {
+      "postgrad": {
+        "period": "2026 - 2027",
+        "title": "Post-Graduation in Generative AI",
+        "institution": "Universidade Federal de Goiás (UFG)",
+        "description": "Specialized curriculum focusing on LLMs, Agentic AI, and Machine Learning Architecture."
+      },
+      "bachelor": {
+        "period": "Completed",
+        "title": "Bachelor of Information Systems",
+        "institution": "University Degree",
+        "description": "Core foundation in computer science, software engineering, and system architecture."
+      }
+    }
+  },
+  "Certifications": {
+    "title": "Training & Credentials",
+    "button": "Verify Credentials on Credly",
+    "link": "https://www.credly.com/users/vinicius-do-prado.1b53b92c/badges",
+    "groups": {
+      "genai": {
+        "title": "GenAI & Cutting-Edge",
+        "items": [
+          "Anthropic MCP (Advanced Topics)",
+          "IBM GenAI for Business Leaders"
+        ]
+      },
+      "aws": {
+        "title": "AWS Cloud Infrastructure",
+        "items": [
+          "AWS EKS (Kubernetes)",
+          "AWS Fargate Containers",
+          "AWS Observability Core"
+        ]
+      },
+      "datadog": {
+        "title": "Datadog & SRE Core",
+        "items": [
+          "Datadog Log Management",
+          "Datadog Workflows (SRE)",
+          "Datadog SRE Core"
+        ]
+      }
+    }
+  },
+  "Projects": {
+    "title": "Featured Projects",
+    "filters": {
+      "all": "All",
+      "private": "Enterprise & private projects",
+      "public": "Open source"
+    },
+    "enterpriseBadge": "Enterprise Case Study | Built at Itaú Unibanco",
+    "items": {
+      "project1": {
+        "title": "Engineering self-service portal",
+        "description": "Centralized engineering tools and diagnostics.",
+        "tags": "Java • AWS"
+      },
+      "project2": {
+        "title": "Incident triage automation",
+        "description": "Connected operational signals to response workflows.",
+        "tags": "SRE • Observability"
+      },
+      "project3": {
+        "title": "Test data platform modernization",
+        "description": "Moved test-data workflows to a cloud backend.",
+        "tags": "Java • AWS"
+      }
+    },
+    "techAll": "All technologies",
+    "empty": "No projects match this filter."
   }
 }

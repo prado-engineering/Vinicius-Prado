@@ -25,3 +25,9 @@ export function portfolioMetadata(locale: string, title: string, description: st
     openGraph: { title, description, url: canonical, type: "website", siteName: "Prado Engineering" },
   };
 }
+
+const configuredUpworkProfile = process.env.NEXT_PUBLIC_UPWORK_PROFILE_URL?.trim();
+export const upworkProfile = configuredUpworkProfile &&
+  /^https:\/\/www\.upwork\.com\/freelancers\/[\w~%.-]+\/?$/.test(configuredUpworkProfile)
+  ? configuredUpworkProfile
+  : undefined;

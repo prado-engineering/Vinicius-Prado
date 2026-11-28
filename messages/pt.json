@@ -81,7 +81,11 @@
         "name": "RSI · Engenharia de qualidade",
         "body": "Automação de testes e preparação de dados para software empresarial."
       }
-    }
+    },
+    "upworkCTA": "Ver perfil no Upwork",
+    "legacyScope": "Este resumo público omite arquitetura interna e métricas que aguardam autorização.",
+    "playBackground": "Reproduzir vídeo de fundo",
+    "pauseBackground": "Pausar vídeo de fundo"
   },
   "Cases": {
     "reactive-banking-harness": {
@@ -107,5 +111,129 @@
       "flow": "Uma atividade enviada entra no fluxo do tutor. O worker processa evidências e a aplicação lê o estado de progresso persistido.",
       "diagram": "flowchart TD\n A[\"Atividade enviada\"] --> B[\"Fluxo do tutor\"] --> C[\"Worker de evidências\"] --> D[\"Progresso no Supabase\"]"
     }
+  },
+  "Nav": {
+    "about": "Sobre",
+    "experience": "Experiência",
+    "projects": "Projetos"
+  },
+  "AboutPage": {
+    "title": "Sobre Mim",
+    "pillars": {
+      "blueprint": {
+        "title": "Os Alicerces e a Família",
+        "content": "Minha curiosidade por tecnologia começou antes do bacharelado em Sistemas de Informação. Gosto de desenvolver software, melhorar a qualidade e facilitar a operação dos sistemas. Minha família é a base de como trabalho, com responsabilidade, curiosidade e compromisso com o que entrego."
+      },
+      "scale": {
+        "title": "Escala e Ecossistema de Core Banking",
+        "content": "Desenvolvi e ampliei automação de testes e sistemas para serviços financeiros, atuando em web, mobile e backend. Minha experiência inclui modernização de software legado e validação de integrações críticas."
+      },
+      "frontier": {
+        "title": "SRE, Portal de Soluções e Fronteira de IA",
+        "content": "Meu trabalho abrange plataformas Java e AWS, observabilidade, automação de triagem de incidentes e IA aplicada à engenharia de software. Busco dar às equipes verificações reproduzíveis e evidências para diagnosticar problemas e melhorar integrações."
+      }
+    },
+    "manifesto": {
+      "title": "A Visão: Engenharia de Software na Era da IA",
+      "content": "Com a ascensão da Inteligência Artificial Generativa, a velocidade de escrita de código aumentou exponencialmente. No entanto, a falta de consistência, testes e robustez tornou-se o maior gargalo das organizações modernas. Código gerado em alta velocidade sem os devidos pilares de qualidade resulta em débitos técnicos catastróficos.\n\nMinha visão é liderar o movimento de <bold>AI-Driven Quality</bold> e <bold>Spec-Driven Development (SDD)</bold>. Acredito que a Engenharia de Software moderna exige uma abordagem holística: conectar arquiteturas robustas baseadas em eventos (Event-Driven) e plataformas de desenvolvimento a ambientes de simulação isolados (Test Harness). Meu background multidisciplinar integrando Engenharia, SRE e Qualidade de Software é o diferencial crucial para antecipar riscos de produção, garantir segurança e sustentar decisões técnicas fundamentadas em dados reais de observabilidade."
+    }
+  },
+  "Experience": {
+    "title": "Experiência Profissional",
+    "roles": {
+      "role1": {
+        "period": "2020 - Presente",
+        "title": "Engenheiro de Software e Arquiteto de Qualidade · Itaú Unibanco",
+        "description": "2026 | Engenharia de plataforma e SRE. Desenvolvi ferramentas internas e automatizei etapas de triagem e diagnóstico de incidentes.\n\n2025 | Plataformas cloud e IA aplicada. Desenvolvi fluxos de dados de teste com Java 21, Spring Boot, Angular e AWS. Avaliei fluxos de desenvolvimento e testes assistidos por IA.\n\n2023–2024 | Observabilidade e Shift-Left. Desenvolvi práticas de telemetria e automação de testes. Usei virtualização de serviços para validar contratos de integração em CI.\n\n2020–2022 | Engenharia e modernização. Contribuí para modernizar regras financeiras legadas em Java, usando aritmética decimal para preservar a precisão.",
+        "skills": "Platform Engineering • GenAI • Java 21 • AWS • DataDog • Python • React • Quality Engineering • Software Engineering"
+      },
+      "role2": {
+        "period": "2017 - 2020",
+        "title": "Analista de Automação de Testes · Wipro",
+        "description": "Desenvolvi automação ponta a ponta para jornadas bancárias e de investimento.\n\nMobile: desenvolvi suítes de regressão e integrei grades de execução em dispositivos.\n\nWeb e APIs: desenvolvi frameworks com Selenium e LeanFT e validação REST com REST Assured.\n\nEntrega: trabalhei com equipes técnicas e de negócio para validar cenários de release.",
+        "skills": "Quality Engineering • Automation • Mobile • AWS • Development"
+      },
+      "role3": {
+        "period": "2015 - 2017",
+        "title": "Analista de Automação de Testes & Estagiário • RSI / Keeggo",
+        "description": "2017 | Analista de Automação de Testes. Desenvolvi fluxos Talend ETL para dados de teste e automatizei cenários web e desktop em projetos financeiros.\n\n2015–2016 | Estagiário de Tecnologia. Mantive ferramentas internas e melhorei processos do departamento.",
+        "skills": "Test Engineering • Financial Systems • Agile"
+      }
+    }
+  },
+  "Education": {
+    "title": "Formação Acadêmica",
+    "items": {
+      "postgrad": {
+        "period": "2026 - 2027",
+        "title": "Pós-Graduação em Inteligência Artificial Generativa",
+        "institution": "Universidade Federal de Goiás (UFG)",
+        "description": "Currículo especializado com foco em LLMs, Agentes IA e Arquitetura de Machine Learning."
+      },
+      "bachelor": {
+        "period": "Concluído",
+        "title": "Bacharelado em Sistemas de Informação",
+        "institution": "Ensino Superior",
+        "description": "Fundação sólida em ciência da computação, engenharia de software e arquitetura de sistemas."
+      }
+    }
+  },
+  "Certifications": {
+    "title": "Formação complementar e credenciais",
+    "button": "Verificar Credenciais no Credly",
+    "link": "https://www.credly.com/users/vinicius-do-prado.1b53b92c/badges",
+    "groups": {
+      "genai": {
+        "title": "GenAI & Tecnologias de Ponta",
+        "items": [
+          "Anthropic MCP (Advanced Topics)",
+          "IBM GenAI para Líderes"
+        ]
+      },
+      "aws": {
+        "title": "Infraestrutura Cloud AWS",
+        "items": [
+          "AWS EKS (Kubernetes)",
+          "AWS Fargate Containers",
+          "AWS Observabilidade Core"
+        ]
+      },
+      "datadog": {
+        "title": "Datadog & SRE Core",
+        "items": [
+          "Datadog Log Management",
+          "Datadog Workflows (SRE)",
+          "Datadog SRE Core"
+        ]
+      }
+    }
+  },
+  "Projects": {
+    "title": "Projetos em Destaque",
+    "filters": {
+      "all": "Todos",
+      "private": "Projetos empresariais e privados",
+      "public": "Código aberto"
+    },
+    "enterpriseBadge": "Case de Engenharia | Construído no Itaú Unibanco",
+    "items": {
+      "project1": {
+        "title": "Portal de autoatendimento de engenharia",
+        "description": "Centralização de ferramentas de engenharia e diagnóstico.",
+        "tags": "Java • AWS"
+      },
+      "project2": {
+        "title": "Automação de triagem de incidentes",
+        "description": "Integração de sinais operacionais com fluxos de resposta.",
+        "tags": "SRE • Observability"
+      },
+      "project3": {
+        "title": "Modernização de plataforma de dados de teste",
+        "description": "Migração de fluxos de dados de teste para um backend em nuvem.",
+        "tags": "Java • AWS"
+      }
+    },
+    "techAll": "Todas as tecnologias",
+    "empty": "Nenhum projeto corresponde a este filtro."
   }
 }

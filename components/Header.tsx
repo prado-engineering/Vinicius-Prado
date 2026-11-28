@@ -3,7 +3,8 @@ import Link from "next/link";
 import LocaleSwitcher from "./LocaleSwitcher";
 
 export default async function Header({ locale }: { locale: string }) {
-  const t = await getTranslations("Nav");
+  const t = await getTranslations({ locale, namespace: "Nav" });
+  const site = await getTranslations({ locale, namespace: "Site" });
 
   return (
     <header className="fixed top-0 inset-x-0 z-50 bg-navy-950/75 backdrop-blur-md border-b border-navy-800/50">
@@ -17,9 +18,12 @@ export default async function Header({ locale }: { locale: string }) {
         </div>
 
         {/* Center: Navigation Links */}
-        <nav className="flex items-center space-x-3 sm:space-x-8">
-          <Link href={`/${locale}#about`} className="text-xs sm:text-sm font-medium text-navy-400 hover:text-navy-100 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400 focus-visible:ring-offset-2 focus-visible:ring-offset-navy-950">
+        <nav aria-label={site("navigation")} className="flex items-center space-x-2 sm:space-x-6">
+          <Link href={`/${locale}#about`} className="hidden sm:inline text-xs sm:text-sm font-medium text-navy-200 hover:text-navy-100 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400 focus-visible:ring-offset-2 focus-visible:ring-offset-navy-950">
             {t('about')}
+          </Link>
+          <Link href={`/${locale}#services`} className="text-xs sm:text-sm font-medium text-navy-200 hover:text-white">
+            {site("services")}
           </Link>
           <Link href={`/${locale}#experience`} className="hidden sm:block text-xs sm:text-sm font-medium text-navy-400 hover:text-navy-100 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400 focus-visible:ring-offset-2 focus-visible:ring-offset-navy-950">
             {t('experience')}
@@ -32,15 +36,6 @@ export default async function Header({ locale }: { locale: string }) {
         {/* Right: Social & Language Switcher */}
         <div className="flex items-center justify-end flex-shrink-0 space-x-2 sm:space-x-4">
           
-          {/* Command Palette Cue */}
-          <div className="hidden xl:flex flex-shrink-0 items-center space-x-2 bg-navy-900/50 border border-navy-800 rounded-md px-3 py-1.5 text-xs text-navy-400 cursor-text hover:bg-navy-800/50 hover:text-navy-300 transition-colors">
-            <svg className="w-3.5 h-3.5 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
-            </svg>
-            <span>Search...</span>
-            <kbd className="ml-2 font-mono bg-navy-950 px-1.5 py-0.5 rounded border border-navy-700 text-[10px] text-navy-300">⌘K</kbd>
-          </div>
-
           <a
             href="https://github.com/prado-x"
             target="_blank"
@@ -53,7 +48,7 @@ export default async function Header({ locale }: { locale: string }) {
             </svg>
           </a>
           <div className="hidden sm:block w-px h-4 bg-navy-800" />
-          <LocaleSwitcher currentLocale={locale} />
+          <LocaleSwitcher currentLocale={locale} label={site("languages")} />
         </div>
         
       </div>

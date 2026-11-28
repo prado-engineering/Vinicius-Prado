@@ -37,11 +37,11 @@ body {
 }
 
 :root { color-scheme: dark; }
-body { margin: 0; font-family: system-ui, sans-serif; }
+body { margin: 0; }
 a, summary { -webkit-tap-highlight-color: transparent; }
 :where(a, summary):focus-visible { outline: 2px solid #7de5db; outline-offset: 4px; border-radius: 3px; }
-[id] { scroll-margin-top: 1.5rem; }
-.site-shell { width: min(100% - 2.5rem, 70rem); margin-inline: auto; }
+main [id] { scroll-margin-top: 5.5rem; }
+.site-shell { width: min(100% - 3rem, 58rem); margin-inline: auto; }
 .site-header, .site-footer { border-block-end: 1px solid #252d36; }
 .header-inner, .footer-inner { min-height: 5rem; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem 1.5rem; padding-block: 0.65rem; }
 .brand { display: flex; align-items: center; gap: 0.65rem; font-weight: 700; color: #f1f5f9; }
@@ -52,7 +52,7 @@ a, summary { -webkit-tap-highlight-color: transparent; }
 .language-nav a { padding-inline: 0.45rem; }
 .language-nav a[aria-current] { color: #7de5db; font-weight: 700; }
 .main-nav a:hover, .language-nav a:hover, .footer-inner a:hover { color: #7de5db; }
-.skip-link { position: absolute; inset: 0.5rem auto auto 0.5rem; z-index: 5; transform: translateY(-200%); padding: 0.75rem; background: #7de5db; color: #0b171a; }
+.skip-link { position: absolute; inset: 0.5rem auto auto 0.5rem; z-index: 60; transform: translateY(-200%); padding: 0.75rem; background: #7de5db; color: #0b171a; }
 .skip-link:focus { transform: none; }
 
 .hero { position: relative; padding-block: clamp(3rem, 6vw, 6rem); }
@@ -89,7 +89,7 @@ h3, h4 { font-size: 1.24rem; }
 .contact-panel { border: 1px solid #426767; background: rgb(20 33 39 / 72%); backdrop-filter: blur(16px) saturate(135%); border-radius: 0.8rem; padding: clamp(1.3rem, 4vw, 2.5rem); }
 .site-footer { border-block-start: 1px solid #252d36; border-block-end: 0; }
 .footer-inner { color: #b7c6d4; font-size: 0.875rem; }
-.detail-page { padding-block: 2rem 4rem; }
+.detail-page { padding-block: 6rem 4rem; }
 .detail-page header { padding-block: 2.5rem 1rem; }
 .detail-page h1 { font-size: clamp(2.2rem, 5vw, 4.15rem); }
 .detail-page .portfolio-card h2 { font-size: 1.3rem; letter-spacing: -0.02em; }
@@ -108,3 +108,8 @@ pre { overflow-x: auto; padding: 1rem; background: #0b0c10; margin-block: 1rem; 
 
 .site-header, .site-footer { background: rgb(11 12 16 / 75%); backdrop-filter: blur(16px) saturate(135%); }
 .glass-panel { background: rgb(18 21 27 / 68%); border: 1px solid rgb(148 163 184 / 25%); backdrop-filter: blur(16px) saturate(135%); }
+
+.detail-page .case-hero { margin-top: 1.25rem; padding: clamp(1.5rem, 5vw, 3rem); border-radius: 1.5rem; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: 0.01ms !important; }
+}

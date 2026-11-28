@@ -1,7 +1,11 @@
-import Link from "next/link";
+import About from "../../components/About";
+import Experience from "../../components/Experience";
+import Education from "../../components/Education";
+import CertificationsGrid from "../../components/CertificationsGrid";
+import FeaturedProjects from "../../components/FeaturedProjects";
 import AnimatedHero from "../../components/AnimatedHero";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { caseSlugs, github, linkedin, portfolioMetadata } from "../../lib/portfolio";
+import { portfolioMetadata, upworkProfile } from "../../lib/portfolio";
 
 type Props = { params: Promise<{ locale: string }> };
 
@@ -15,11 +19,11 @@ export default async function Home({ params }: Props) {
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: "Site" });
-  const projects = await getTranslations({ locale, namespace: "Cases" });
 
   return (
-    <main id="main-content" tabIndex={-1}>
-      <section className="hero site-shell" aria-labelledby="home-title">
+    <main className="flex flex-col w-full selection:bg-navy-800 selection:text-navy-100 pb-24 pt-16" id="main-content" tabIndex={-1}>
+      <section className="relative min-h-screen flex items-center justify-center px-6 lg:px-12 py-20 overflow-hidden" aria-labelledby="home-title">
+        <div className="relative z-10 max-w-5xl mx-auto w-full">
         <AnimatedHero translations={{
           badge: "Vinicius Prado · Python · Java · AWS · APIs",
           headline: t("headline"),
@@ -30,7 +34,10 @@ export default async function Home({ params }: Props) {
             description: t(`workflow.${step}.body`),
           })),
         }} />
+        </div>
       </section>
+
+      <About />
 
       <section className="site-section site-shell" id="services">
         <h2>{t("services")}</h2>
@@ -45,55 +52,16 @@ export default async function Home({ params }: Props) {
         </div>
       </section>
 
-      <section className="site-section site-shell" id="projects">
-        <h2>{t("projects")}</h2>
-        <p className="section-intro">{t("portfolioIntro")}</p>
-        <h3 id="case-studies" className="case-heading">{t("caseStudies")}</h3>
-        <div className="card-grid case-grid">
-          {caseSlugs.map((slug) => (
-            <article className="portfolio-card case-card" key={slug}>
-              <p className="eyebrow">{projects(`${slug}.status`)}</p>
-              <h4><Link href={`/${locale}/projects/${slug}/`}>{projects(`${slug}.title`)}</Link></h4>
-              <p>{projects(`${slug}.summary`)}</p>
-              <Link className="text-link" href={`/${locale}/projects/${slug}/`}>{t("viewCase")}</Link>
-            </article>
-          ))}
-        </div>
-      </section>
-
-      <div className="site-section site-shell split-section">
-        <section id="about">
-          <h2>{t("about")}</h2>
-          <p>{t("bio")}</p>
-        </section>
-        <section id="expertise">
-          <h2>{t("expertise")}</h2>
-          <ul className="expertise-list">
-            {["backend", "automation", "quality"].map((item) => <li key={item}>{t(`skills.${item}`)}</li>)}
-          </ul>
-        </section>
-      </div>
-
-      <div className="site-section site-shell split-section">
-        <section id="experience">
-          <h2>{t("experience")}</h2>
-          {["Itau", "Wipro", "RSI"].map((employer) => (
-            <article className="experience-entry" key={employer}>
-              <h3>{t(`roles.${employer}.name`)}</h3><p>{t(`roles.${employer}.body`)}</p>
-            </article>
-          ))}
-        </section>
-        <section id="education">
-          <h2>{t("education")}</h2>
-          <article className="experience-entry"><h3>{t("degree")}</h3></article>
-        </section>
-      </div>
+      <Experience />
+      <Education />
+      <CertificationsGrid />
+      <FeaturedProjects />
 
       <section className="site-section site-shell" id="contact">
         <div className="contact-panel">
           <h2>{t("contact")}</h2>
           <p>{t("contactBody")}</p>
-          <div className="actions"><a className="button primary" href={github}>GitHub</a><a className="button" href={linkedin}>LinkedIn</a></div>
+          {upworkProfile && <div className="actions"><a className="button primary" href={upworkProfile}>{t("upworkCTA")}</a></div>}
         </div>
       </section>
     </main>
