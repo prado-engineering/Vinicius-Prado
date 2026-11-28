@@ -1,24 +1,141 @@
 {
+  "Site": {
+    "title": "Vinicius Prado | AI Automation & Integration Engineer",
+    "headline": "AI Automation & Integration Engineer",
+    "description": "I connect systems, automate manual workflows, and make API integrations easier to test and operate.",
+    "skip": "Skip to content",
+    "navigation": "Main navigation",
+    "languages": "Languages",
+    "services": "Services",
+    "projects": "Portfolio",
+    "experience": "Professional experience",
+    "contact": "Contact",
+    "viewProjects": "View projects",
+    "viewServices": "Explore services",
+    "delivery": "How I work",
+    "portfolioIntro": "Explore a reproducible API validation kit and a case study on persistent memory in an AI tutor.",
+    "caseStudies": "Case studies",
+    "viewCase": "Read case study",
+    "about": "About",
+    "bio": "I’m Vinicius Prado, a Brazilian software engineer with experience in backend development, test automation, and observability for enterprise financial systems. Prado Engineering is the name I use for my independent portfolio.",
+    "expertise": "Technical expertise",
+    "education": "Education",
+    "degree": "Bachelor’s degree in Information Systems",
+    "contactBody": "For projects introduced through Upwork, please use Upwork Messages to discuss scope and next steps before a contract starts.",
+    "back": "Back to portfolio",
+    "unavailable": "This case study is under editorial review",
+    "problem": "Business problem",
+    "solution": "Solution",
+    "evidence": "Evidence",
+    "limits": "Scope and limitations",
+    "architecture": "Architecture",
+    "showDiagram": "Show architecture diagram",
+    "run": "Run the demo",
+    "source": "View the versioned kit",
+    "workflow": {
+      "connect": {
+        "title": "Connect systems",
+        "body": "Align API contracts and data mappings."
+      },
+      "automate": {
+        "title": "Automate workflows",
+        "body": "Handle retries and route exceptions for review."
+      },
+      "validate": {
+        "title": "Verify outcomes",
+        "body": "Test critical paths and document the results."
+      }
+    },
+    "offers": {
+      "integration": {
+        "title": "API & workflow integration",
+        "body": "Move data between tools and services without manual handoffs. Keep duplicate events and transient failures from corrupting the workflow.",
+        "output": "API connectors, mappings, and integration tests."
+      },
+      "ai": {
+        "title": "AI workflow automation",
+        "body": "Extract or classify information, validate structured outputs, and send uncertain cases to a person for review.",
+        "output": "Structured outputs, review steps, and an audit trail."
+      },
+      "reliability": {
+        "title": "API reliability & testing",
+        "body": "Find slow or failing dependencies and verify what happens when a critical integration breaks.",
+        "output": "Reproducible tests, diagnostics, and runbooks."
+      }
+    },
+    "skills": {
+      "backend": "Backend and integration · Python, Java, AWS, REST APIs",
+      "automation": "Applied AI · structured outputs, persistent memory, MCP",
+      "quality": "Reliability · automated testing, performance, observability"
+    },
+    "roles": {
+      "Itau": {
+        "name": "Itaú Unibanco · Software engineering",
+        "body": "Backend development, API reliability, automation, and observability for financial systems."
+      },
+      "Wipro": {
+        "name": "Wipro · Test automation",
+        "body": "Automated validation of mobile, web, and API workflows in financial systems."
+      },
+      "RSI": {
+        "name": "RSI · Quality engineering",
+        "body": "Test automation and data preparation for enterprise software."
+      }
+    },
+    "upworkCTA": "View Upwork profile",
+    "legacyScope": "This public summary omits internal architecture and metrics pending authorization.",
+    "playBackground": "Play background video",
+    "pauseBackground": "Pause background video"
+  },
+  "Cases": {
+    "reactive-banking-harness": {
+      "title": "AIOneVT Reusable Validation Kit 1.0",
+      "status": "Public kit · synthetic demonstration",
+      "summary": "Validate multi-step API workflows against fictional financial services and generate evidence another engineer can reproduce.",
+      "problem": "When setup data and dependencies are part of a workflow, it can be hard to distinguish a setup failure from a defect in the application under test.",
+      "solution": "A Node.js runner reads a scenario, checks prerequisites, calls local HTTP mocks, and writes assertions, traces, and HTML reports.",
+      "evidence": "Local reproduction verified 85 manifest entries, 11 automated tests, and all eight expected synthetic outcomes. Expected negative outcomes include an incorrect association and a blocked dependency.",
+      "limits": "The kit uses two fictional contracts and local mocks. Replay behavior is supplied by the mock. The results apply to the synthetic scenarios.",
+      "flow": "The scenario defines expected outcomes. The runner executes the plan against local mocks, checks assertions, and records evidence.",
+      "diagram": "flowchart TD\n A[\"Scenario\"] --> B[\"Validation plan\"] --> C[\"Node.js runner\"]\n C --> D[\"Local HTTP mocks\"]\n C --> E[\"Assertions and reports\"]",
+      "setup": "Clone the public repository and use Node.js 24 or 26. The demo runs locally without installing package dependencies."
+    },
+    "english-brain": {
+      "title": "English Together · AI tutor with persistent memory",
+      "status": "Private implementation · public case study",
+      "summary": "Preserve learning context between sessions and record progress from structured practice evidence.",
+      "problem": "A single tutoring conversation can offer feedback, but progress tracking needs continuity across sessions and a way to distinguish independent responses from assisted practice.",
+      "solution": "The implementation uses Next.js, Supabase/Postgres, Gemini, and LangGraph. A worker processes practice evidence for the progress model. The private project also defines an MCP integration for authorized tools.",
+      "evidence": "Illustrative example: a learner submits a fictional API status update. The tutor suggests a clearer sentence, and the practice record distinguishes the original response from the assisted rewrite.",
+      "limits": "This case study describes the architecture with a fictional example. The source and learning records are private. Deployment readiness and a live demonstration remain subject to validation.",
+      "flow": "A practice submission enters the tutor workflow. The worker processes evidence and the application reads the persisted progress state.",
+      "diagram": "flowchart TD\n A[\"Practice submission\"] --> B[\"Tutor workflow\"] --> C[\"Evidence worker\"] --> D[\"Supabase progress state\"]"
+    }
+  },
   "Nav": {
     "about": "About",
     "experience": "Experience",
     "projects": "Projects"
   },
-  "Hero": {
-    "badge": "SOFTWARE ENGINEER & QUALITY ARCHITECT",
-    "headline": "Orchestrating Software Engineering, Full-Stack Quality & GenAI",
-    "bio": "As a Software Engineer and Quality Architect, I bridge backend, frontend, and mobile development with software quality across the entire lifecycle. I architect high-performance solutions, build robust applications, design automation frameworks, and construct intelligent GenAI agents to optimize the developer lifecycle.",
-    "metrics": {
-      "coverageValue": "95%+",
-      "coverageLabel": "Code Coverage Scale",
-      "defectsValue": "7s",
-      "defectsLabel": "Async Orchestration (from 5m)",
-      "experienceValue": "10+",
-      "experienceLabel": "Years in Quality Architecture"
+  "AboutPage": {
+    "title": "About Me",
+    "pillars": {
+      "blueprint": {
+        "title": "Foundations & Family",
+        "content": "My curiosity about technology began before my Information Systems degree. I enjoy building software, improving quality, and making systems easier to operate. My family is the foundation of how I work: with responsibility, curiosity, and commitment to what I deliver."
+      },
+      "scale": {
+        "title": "Scale & Core Banking Ecosystem",
+        "content": "I have built and expanded test automation and software systems in financial services, working across web, mobile, and backend. My experience includes modernizing legacy software and helping teams validate critical integrations."
+      },
+      "frontier": {
+        "title": "SRE, Solutions Portal & AI Frontier",
+        "content": "My work spans Java and AWS platforms, observability, incident triage automation, and applied AI for software engineering. I focus on giving teams reproducible checks and evidence they can use to diagnose problems and improve integrations."
+      }
     },
-    "buttons": {
-      "projects": "Inspect Real Cases",
-      "linkedin": "Connect on LinkedIn"
+    "manifesto": {
+      "title": "The Vision: Software Engineering in the AI Era",
+      "content": "With the rise of Generative AI, code generation speed has increased exponentially. However, the lack of consistency, testing, and robustness has become the single largest bottleneck for modern engineering organizations. Code written at warp speed without proper quality guardrails yields catastrophic technical debt.\n\nMy vision is to lead the charge in <bold>AI-Driven Quality</bold> and <bold>Spec-Driven Development (SDD)</bold>. Modern Software Engineering demands a holistic approach: bridging complex Event-Driven architectures and developer platform frameworks with isolated simulation harnesses. My multi-disciplinary background combining Software Engineering, SRE, and Quality Architecture serves as the key differentiator to anticipate production risks, ensure data security, and sustain technical decisions backed by real observability data."
     }
   },
   "Experience": {
@@ -26,20 +143,20 @@
     "roles": {
       "role1": {
         "period": "2020 - Present",
-        "title": "Software Engineer & Quality Architect • Itaú Unibanco",
-        "description": "My trajectory at Latin America's largest bank evolved from a software engineer and quality assurance role to a Software Engineer & Quality Architect, bridging code construction with testing maturity:\n\n• 2026 | Solution Hubs, Portal CRQ & SRE: Expanded the backend into a central Solution Hub and engineered the CRQ Portal (GitHub Pages integrating StackSpot AI Chatbots, QuickSight dashboards, and secure admin access). Architected \"First Responder\" workflows using Datadog and ServiceNow, automating incident triage in seconds.\n\n• 2025 | Cloud Platforms & AI Discovery: Built a cloud Full-Stack mass data platform (Java 21 Virtual Threads, Spring Boot, Angular, ECS Fargate) that parallelized requests across 30+ credit APIs, slashing latency from 5 minutes to 7 seconds. Led benchmarks for Devin.AI and Copilot Agent Mode, pushing coverage to 90%.\n\n• 2023-2024 | Observability & Shift-Left: Engineered SRE and telemetry solutions in the CRQ team. Led community-wide test marathons, boosting codebase coverage from 25% to 70%. Shipped intelligent service virtualization tools capable of auto-recovering API contracts during pipeline execution.\n\n• 2020-2022 | Engineering & Modernization: Developed and optimized software in Custody and Renegotiation squads. Contributed hands-on to the Java modernization of the legacy IOF tax calculator, migrating complex Mainframe rules into clean Java code using BigDecimal to guarantee mathematical precision.",
+        "title": "Software Engineer & Quality Architect · Itaú Unibanco",
+        "description": "2026 | Platform Engineering & SRE. Built internal engineering tools and automated parts of incident triage and diagnostics.\n\n2025 | Cloud Platforms & Applied AI. Built test-data workflows using Java 21, Spring Boot, Angular and AWS. Evaluated AI-assisted development and test workflows.\n\n2023–2024 | Observability & Shift-Left. Developed telemetry and test automation practices. Used service virtualization to validate integration contracts in CI.\n\n2020–2022 | Engineering & Modernization. Contributed to modernization of legacy financial logic in Java, using decimal arithmetic for precision.",
         "skills": "Platform Engineering • GenAI • Java 21 • AWS • DataDog • Python • React • Quality Engineering • Software Engineering"
       },
       "role2": {
         "period": "2017 - 2020",
-        "title": "Test Automation Analyst • Wipro (Fully allocated at Bradesco Bank)",
-        "description": "Developed and scaled end-to-end (E2E) test automation frameworks for major digital banking applications (Next Bank) and investment platforms (Agora Investments), focusing on core mobile architecture and API reliability:\n\n• Mobile Automation Infrastructure: Engineered robust E2E full-stack mobile testing suites, integrating execution grids via Mobile Center to cut regression cycle times.\n\n• Multi-Layer Frameworks: Designed and maintained scalable web testing frameworks using Selenium and LeanFT paired with automated REST API validation layers via Rest-Assured.\n\n• Cross-Functional Collaboration: Acted as the technical quality bridge between development squads and business units, accelerating release cycles while maintaining an exceptionally low production defect rate.",
+        "title": "Test Automation Analyst · Wipro",
+        "description": "Built end-to-end automation for digital banking and investment workflows.\n\nMobile: developed regression suites and integrated device execution grids.\n\nWeb and API: built Selenium and LeanFT frameworks and REST validation with REST Assured.\n\nDelivery: worked with engineering and business teams to validate release scenarios.",
         "skills": "Quality Engineering • Automation • Mobile • AWS • Development"
       },
       "role3": {
         "period": "2015 - 2017",
         "title": "Test Automation Analyst & Intern • RSI / Keeggo",
-        "description": "Started as a technology intern and was promoted to Automation Analyst due to technical knowledge applied in projects for major clients (Santander, Rabobank, Itaú, BV, Banco Original, and Cielo):\n\n• 2017 | Automation Analyst: Developed and optimized automated data ingestion workflows using Talend ETL to ensure test data accuracy. Assisted in building web and desktop UI test scripts under strict banking security guidelines.\n\n• 2015-2016 | Technology Intern: Managed internal tools, optimizing departmental workflows.",
+        "description": "2017 | Test Automation Analyst. Developed Talend ETL workflows for test data and automated web and desktop scenarios for financial projects.\n\n2015–2016 | Technology Intern. Maintained internal tools and improved departmental workflows.",
         "skills": "Test Engineering • Financial Systems • Agile"
       }
     }
@@ -62,21 +179,32 @@
     }
   },
   "Certifications": {
-    "title": "Credentials & Certifications",
+    "title": "Training & Credentials",
     "button": "Verify Credentials on Credly",
     "link": "https://www.credly.com/users/vinicius-do-prado.1b53b92c/badges",
     "groups": {
       "genai": {
         "title": "GenAI & Cutting-Edge",
-        "items": ["Anthropic MCP (Advanced Topics)", "UFG Generative AI Specialist", "IBM GenAI for Business Leaders"]
+        "items": [
+          "Anthropic MCP (Advanced Topics)",
+          "IBM GenAI for Business Leaders"
+        ]
       },
       "aws": {
         "title": "AWS Cloud Infrastructure",
-        "items": ["AWS EKS (Kubernetes)", "AWS Fargate Containers", "AWS Observability Core"]
+        "items": [
+          "AWS EKS (Kubernetes)",
+          "AWS Fargate Containers",
+          "AWS Observability Core"
+        ]
       },
       "datadog": {
         "title": "Datadog & SRE Core",
-        "items": ["Datadog Log Management", "Datadog Workflows (SRE)", "Datadog SRE Core"]
+        "items": [
+          "Datadog Log Management",
+          "Datadog Workflows (SRE)",
+          "Datadog SRE Core"
+        ]
       }
     }
   },
@@ -84,90 +212,28 @@
     "title": "Featured Projects",
     "filters": {
       "all": "All",
-      "private": "Enterprise Architectures (Private)",
-      "public": "Open-Source Frameworks (Public)"
+      "private": "Enterprise & private projects",
+      "public": "Open source"
     },
     "enterpriseBadge": "Enterprise Case Study | Built at Itaú Unibanco",
     "items": {
       "project1": {
-        "title": "Portal CRQ - Simplifica AI",
-        "description": "Engineering autonomy Hub unifying Mass Generation (Hexagonal/Java 21), SRE Runbooks, AI Chatbots, and automated Architectural Compliance Diagnostics via the GitHub API.",
-        "tags": "Java 21 • React • Hexagonal Architecture • AWS ECS Fargate • GitHub API • S3",
-        "type": "private"
+        "title": "Engineering self-service portal",
+        "description": "Centralized engineering tools and diagnostics.",
+        "tags": "Java • AWS"
       },
       "project2": {
-        "title": "First Responder SRE",
-        "description": "Automated incident triage and response orchestration. Connects Datadog Workflows, ServiceNow, and Slack to slash on-call paging latency from hours to minutes.",
-        "tags": "Datadog Workflows • ServiceNow • Slack API • SRE & Observability",
-        "type": "private"
+        "title": "Incident triage automation",
+        "description": "Connected operational signals to response workflows.",
+        "tags": "SRE • Observability"
       },
       "project3": {
-        "title": "iTomation Modernization",
-        "description": "Modernization and cloud migration of a local Python test data generation tool. Employs Java 21 Virtual Threads and PES parallelism to orchestrate 22 complex backend scenarios.",
-        "tags": "Java 21 • Virtual Threads • Spring Boot • Angular 18 • ECS Fargate",
-        "type": "private"
-      },
-      "project4": {
-        "title": "Reactive Banking Test Harness",
-        "description": "Open-source productivity framework simulating high-concurrency banking scenarios in CI via intelligent mock virtualization (WireMock/Testcontainers), Pact JVM contracts, and chaos engineering.",
-        "tags": "Java 21 • Testcontainers • WireMock • Pact JVM • Chaos Engineering",
-        "type": "public"
-      }
-    }
-  },
-  "AboutPage": {
-    "title": "About Me",
-    "pillars": {
-      "blueprint": {
-        "title": "Foundations & Family",
-        "content": "My technical curiosity began long before I started my degree in Information Systems. I have always wanted to build solutions, drive quality, and optimize systems so they would never fail. My ultimate foundation is my family. I am happily married, share my home with my wife and our pets, and am currently preparing for the arrival of Hannah, the gift that Jesus gave us. My family forged who I am and drives me daily to be my best version, helping me grow, build responsibility, and stay committed. For every project I start, I give my absolute all and always commit to learning whatever is necessary to achieve mastery in what I deliver."
-      },
-      "scale": {
-        "title": "Scale & Core Banking Ecosystem",
-        "content": "I spent the last decade building and scaling automation frameworks and software systems in highly complex ecosystems like those of banking institutions such as Itaú, Bradesco, Santander, Banco Original, Rabobank, Cielo, and Banco BV. I worked end-to-end in the transition, creation, and evolution of systems toward modern architectures, guaranteeing complete, high-impact deliveries that serve millions of customers daily."
-      },
-      "frontier": {
-        "title": "SRE, Solutions Portal & AI Frontier",
-        "content": "Within the Lending community at Itaú Unibanco, I built the CRQ Portal—a static GitHub Pages architecture equipped with AI chatbots, dashboards, runbooks, and diagnostics—centralizing tooling to support our entire community. I also developed the Solutions Hub (with Java 21, Virtual Threads, Spring Boot, and ECS Fargate), slashing the execution time for test data generation from 5 minutes to 7 seconds. Additionally, I led AI agent discoveries with Devin.AI and Copilot Agent Mode (boosting test coverage to 90% across the community's repositories) and architected the 'First Responder' SRE automation flow using Datadog Workflows and ServiceNow to triage incidents in a few minutes."
+        "title": "Test data platform modernization",
+        "description": "Moved test-data workflows to a cloud backend.",
+        "tags": "Java • AWS"
       }
     },
-    "manifesto": {
-      "title": "The Vision: Software Engineering in the AI Era",
-      "content": "With the rise of Generative AI, code generation speed has increased exponentially. However, the lack of consistency, testing, and robustness has become the single largest bottleneck for modern engineering organizations. Code written at warp speed without proper quality guardrails yields catastrophic technical debt.\n\nMy vision is to lead the charge in <bold>AI-Driven Quality</bold> and <bold>Spec-Driven Development (SDD)</bold>. Modern Software Engineering demands a holistic approach: bridging complex Event-Driven architectures and developer platform frameworks with isolated simulation harnesses. My multi-disciplinary background combining Software Engineering, SRE, and Quality Architecture serves as the key differentiator to anticipate production risks, ensure data security, and sustain technical decisions backed by real observability data."
-    }
-  },
-  "ProjectDetails": {
-    "data-platform": {
-      "title": "iTomation Modernization: Enterprise Mass Data Generation Platform | Built at Itaú Unibanco",
-      "stack": "Java 21, Virtual Threads, PES Parallelism, Spring Boot 3.x, Angular 18, JUnit, Jest, Pitest, StrykerJS, Testcontainers, WireMock, LocalStack, Terraform, AWS ECS Fargate, AWS API Gateway, S3, CloudFront, GitHub Actions",
-      "businessProblem": "The legacy platform (iTomation) was a monolithic Python script running purely locally on developers' machines. It forced squads to manually clone and compile code, had countless duplicated API requests due to a lack of shared architecture, and featured a rustic Python UI that only technical staff could operate—creating a severe bottleneck for staging releases.",
-      "technicalSolution": "Overhauled the platform using Domain-Driven Design (DDD) split into core/ and product/ modules, unifying reusable API clients. Built the backend using Java 21 with Spring Boot 3.x and orchestrated 22 complex test profiles (running between 12 and 32 downstream API calls). Solved the 5-minute latency bottleneck by parallelizing requests concurrently using Virtual Threads and Parallel Execution Services (PES) right after a single initial synchronous client ID lookup. The frontend was built with Angular 18 hosted on S3 and CloudFront.",
-      "impactMetrics": "Slashed average test data latency from 5 minutes to 7 seconds. Attained 95% unit test coverage (JUnit) on backend and 92% (Jest) on frontend. Ensured mutation testing standards at 90% (Pitest) and 70% (StrykerJS). Automated infrastructure via Terraform on AWS ECS Fargate with GitHub Actions CI/CD.",
-      "mermaidChart": "graph TD\n  subgraph Frontend [Presentation Layer - Static]\n    UI[Web Portal - Angular 18]\n    CF[AWS CloudFront - CDN]\n    S3[AWS S3 - Hosting]\n    UI <--> CF\n    CF <--> S3\n  end\n  subgraph Gateway [Routing & Security - AWS]\n    GW[AWS API Gateway - Custom Domain]\n    VPC[VPC Link & NLB]\n    CF -->|HTTPS / REST API| GW\n    GW -->|Private Tunnel| VPC\n  end\n  subgraph Backend [Java 21 Platform - Core Engine]\n    Fargate[ECS Fargate Task - Spring Boot 3]\n    Sec[AWS Secrets Manager]\n    PES[Parallel Execution Service]\n    VT[Virtual Threads Executor]\n    VPC --> Fargate\n    Fargate -.->|Keys| Sec\n    Fargate -->|Orchestration| PES\n    PES -->|Thread Forking| VT\n  end\n  subgraph Downstream [Downstream Channels & Consumption]\n    SyncAPI[Client API - Sync Lookup]\n    Broker(PES / Virtual Threads)\n    APIs[12 to 32 Banking APIs]\n    Data[Consolidated Test Data]\n    VT -->|1. Fetch Client ID| SyncAPI\n    SyncAPI -->|Return Client ID| Broker\n    Broker -->|2. Concurrent Parallelization| APIs\n    APIs -->|Data Consolidation| Data\n  end"
-    },
-    "crq-portal": {
-      "title": "Portal CRQ - Simplifica AI: Engineering Autonomy Hub | Built at Itaú Unibanco",
-      "stack": "Java 21, Virtual Threads, Spring Boot 3.x, React, Tailwind CSS, Docusaurus, JUnit, Pitest, Testcontainers, LocalStack, Terraform, AWS ECS Fargate, AWS API Gateway, S3, GitHub Actions",
-      "businessProblem": "The Lending division suffered from scattered operational utilities, slow manual documentation, and barriers to checking architectural health or incident logs. Squashing these pain points demanded a unified portal that centralized test data configurations, runbooks, compliance checkups, and guide books under a self-service design.",
-      "technicalSolution": "Developed a Solutions Hub under Hexagonal Architecture on the backend (Java 21, Spring Boot, and Virtual Threads on ECS Fargate) linked to a static React web portal hosted on GitHub Pages that securely interfaces via AWS API Gateway proxies. The backend encapsulates: 'massa' (parallelized data generator), 'runbook' (S3 persistence of JSON War Room files via POST/GET/DELETE), 'agentchatbot' (contextual LLM integrations with custom personas), and 'arquitetura' (complex evaluator scanning organization repositories via GitHub REST API, scoring 6-month production releases against Lending reference architectures, tracking codeowners, SDD, and BMAD compliance, and writing JSON scorecards to S3). The frontend Lighthouse tab embeds Amazon QuickSight reports alongside a 9-block incident workbook.",
-      "impactMetrics": "Achieved a unified and modular architectural hub. Distributed reference blueprints using a custom CLI tool. Automated architectural diagnostics for 100% of Lending repositories. Reached 95% unit test coverage (JUnit) and 90% mutation coverage (Pitest) across backend domain services.",
-      "mermaidChart": "graph TD\n  subgraph UI [Frontend - React / Docusaurus]\n    Page[GitHub Pages]\n    MassaUI[Mass Data Generation]\n    LightUI[Lighthouse - SRE Incidents]\n    ArchUI[Architectural Diagnostics]\n    ChatUI[AI Chatbot Agent]\n  end\n  subgraph Gateway [API Gateway / Proxy]\n    GW[AWS API Gateway]\n  end\n  subgraph Core [Backend Hub - Hexagonal Architecture]\n    Hub[Java 21 / ECS Fargate]\n    Run[Domain: Runbook SRE]\n    Massa[Domain: Massa de Dados]\n    Arch[Domain: Architecture Validator]\n    Agent[Domain: LLM Wrapper]\n  end\n  subgraph Storage [Infrastructure & External APIs]\n    S3[AWS S3 Buckets]\n    GH[GitHub Rest API]\n    LLM[LLM Provider - Contextual Persona]\n  end\n  Page --> MassaUI & LightUI & ArchUI & ChatUI\n  MassaUI & LightUI & ArchUI & ChatUI -->|REST Proxy Calls| GW\n  GW --> Hub\n  Hub --> Run & Massa & Arch & Agent\n  Run -->|Save/Read JSON| S3\n  Arch -->|POST Trigger / GET JSON| S3\n  Arch -->|Scan Repositories| GH\n  Agent -->|Query via KS| LLM"
-    },
-    "first-responder": {
-      "title": "First Responder SRE: Critical Incident Automation | Built at Itaú Unibanco",
-      "stack": "Datadog Workflows, ServiceNow APIs, AWS S3, QuickSight dashboards, Slack APIs, GitHub Actions",
-      "businessProblem": "Scattered SRE operations and lack of standardized triage for critical production incidents in the Lending division, leading to hours of latency for diagnostics and on-call response.",
-      "technicalSolution": "Engineered the 'First Responder' automation workflow using Datadog Workflows integrated with the ServiceNow API, scanning log failures, executing diagnostics runbooks, and triggering on-call alerts on Slack containing troubleshooting context in minutes.",
-      "impactMetrics": "Slashed average triage and routing latency of production incidents from hours to under 5 minutes, automating diagnostics runbooks and improving overall squad SRE efficiency by 40%.",
-      "mermaidChart": "graph TD\n  subgraph EventSource [Event Source]\n    Prod[Critical Incident - Production]\n    DD(Datadog Monitors / APM Alerts)\n    Prod -->|Logs & Anomalies| DD\n  end\n  subgraph Automation [Automation Orchestration]\n    DDWF(Datadog Workflows)\n    Bot(AI Chatbot - StackSpot API)\n    DD -->|Webhook Trigger| DDWF\n    DDWF <-->|Intelligent Diagnosis| Bot\n  end\n  subgraph SRE_Portal [CRQ Admin Portal & Mappings]\n    S3[AWS S3 - Mappings]\n    Page[GitHub Pages - CRQ Portal UI]\n    DDWF -->|Proxy Auth & Fetch Rules| S3\n    Page <-->|QuickSight Dashboards Query| S3\n  end\n  subgraph Incident_Management [Incident & Alert Management]\n    SNOW[ServiceNow API - Triage]\n    Slack[Slack Alerts On-Call Squads]\n    DDWF -->|1. Automatic Registration & Triage| SNOW\n    DDWF -->|2. Notification & Runbook Link| Slack\n  end"
-    },
-    "reactive-banking-harness": {
-      "title": "Reactive Banking Test Harness & Chaos Engine | Open-Source",
-      "repoLink": "https://github.com/prado-x/reactive-banking-harness",
-      "stack": "Spring Boot 3.x, Java 21, Testcontainers, WireMock Docker Containers, Pact Framework (Consumer-Driven Contracts), GitHub Actions",
-      "description": "Open-source productivity framework focused on simulating high-resilience and concurrent banking scenarios within the CI pipeline.",
-      "technicalSolution": "Complete isolation of the testing environment using WireMock inside Testcontainers instances in GitHub Actions, eliminating network fluctuations. Implementation of contract testing using Pact Framework (Pact-JVM) to shield compatibility of downstream API signatures. Injection of Chaos Engineering (artificial latency and network packet drops via WireMock) to validate if the system's core Virtual Threads self-recover under extreme infrastructure stress.",
-      "mermaidChart": "graph TD\n  subgraph Pipelines [Continuous Integration Pipeline - CI]\n    GHA[GitHub Actions CI Runner]\n  end\n  subgraph TestEnvironment [Isolated Sandbox - Testcontainers]\n    TC(Testcontainers Core Controller)\n    Mock(WireMock Docker - Mocks)\n    Pact(Pact JVM Consumer - Contract Tests)\n    GHA -->|Automatic Provisioning| TC\n    TC -->|Container Spawning| Mock\n    TC -->|Execution Hook| Pact\n  end\n  subgraph ResiliencyEngine [Resilience Validation - Core App]\n    App(Central System - Java 21 Virtual Threads)\n    Chaos(WireMock Chaos Injector - Latency/Drops)\n    Pact -->|Signature Validation| App\n    Mock -->|Service Virtualization| App\n    Chaos -.->|Latency & Packet Drops Injection| App\n    App -->|Auto-Recovery & Circuit Breaking| Status(Resilient Final State)\n  end"
-    }
+    "techAll": "All technologies",
+    "empty": "No projects match this filter."
   }
 }

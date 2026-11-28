@@ -1,11 +1,11 @@
-import type { Metadata } from "next";
 import { Inter, Space_Grotesk, JetBrains_Mono } from "next/font/google";
 import { NextIntlClientProvider } from "next-intl";
-import { getMessages, setRequestLocale } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { locales } from "../../i18n/config";
 import Header from "../../components/Header";
 import Footer from "../../components/Footer";
+import LighthouseMedia from "../../components/LighthouseMedia";
 import NoiseOverlay from "../../components/NoiseOverlay";
 import "../globals.css";
 
@@ -24,11 +24,6 @@ const jetbrainsMono = JetBrains_Mono({
   subsets: ["latin"],
 });
 
-export const metadata: Metadata = {
-  title: "SDET Architecture & GenAI",
-  description: "Portfolio of a Senior SDET and Automation Architect",
-};
-
 export function generateStaticParams() {
   return locales.map((locale) => ({ locale }));
 }
@@ -41,13 +36,12 @@ export default async function LocaleLayout({
   params: Promise<{ locale: string }>;
 }>) {
   const { locale } = await params;
-  setRequestLocale(locale);
-
-  if (!locales.includes(locale as any)) {
+  if (!locales.includes(locale)) {
     notFound();
   }
 
-  const messages = await getMessages();
+  setRequestLocale(locale);
+  const t = await getTranslations({ locale, namespace: "Site" });
 
   return (
     <html
@@ -55,8 +49,11 @@ export default async function LocaleLayout({
       className={`${interBody.variable} ${spaceGroteskDisplay.variable} ${jetbrainsMono.variable} h-full antialiased dark`}
       suppressHydrationWarning
     >
-      <body className="min-h-full flex flex-col bg-navy-950 text-foreground font-sans relative">
-        <NextIntlClientProvider messages={messages}>
+      <body className="min-h-full flex flex-col bg-navy-950 text-foreground font-sans relative isolate">
+        <a className="skip-link" href="#main-content">{t("skip")}</a>
+        <LighthouseMedia playLabel={t("playBackground")} pauseLabel={t("pauseBackground")} />
+        <NoiseOverlay />
+        <NextIntlClientProvider messages={null}>
           <Header locale={locale} />
           <div className="flex-1 w-full">
             {children}
